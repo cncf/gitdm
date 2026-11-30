@@ -5,13 +5,6 @@
 # Note that email addresses below are "best effort" and are out-of-date
 # or inaccurate in many cases. Please do not rely on this email information
 # without verification.
-schiele: rschiele!gmail.com
-	Nokia Corporation
-schischi: adrien+dev!schischi.me
-	London School of Economics and Political Science until 2016-02-01
-	NVIDIA Corporation from 2016-02-01 until 2016-05-01
-	Google LLC from 2016-05-01 until 2016-12-01
-	Meta Platforms Inc. from 2016-12-01
 schlakob: schlakob!users.noreply.github.com
 	Independent until 2017-10-01
 	Conrad Electronic from 2017-10-01 until 2020-09-01
@@ -23872,3 +23865,9 @@ vadim-yangunaev-md: vadim-yangunaev-md!users.noreply.github.com
 vadimberezniker: vadimberezniker!users.noreply.github.com
 	Google LLC until 2021-02-01
 	BuildBuddy from 2021-02-01
+vadimeisenbergibm: vadime!il.ibm.com, vadimeisenbergibm!users.noreply.github.com
+	International Business Machines Corporation
+vadimgudko: vadimgudko!users.noreply.github.com
+	DataArt Solutions Inc. DBA: DeviceHive until 2017-01-01
+	Independent from 2017-01-01 until 2021-03-01
+	DataArt Solutions Inc. DBA: DeviceHive from 2021-03-01

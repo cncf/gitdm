@@ -5,11 +5,6 @@
 # Note that email addresses below are "best effort" and are out-of-date
 # or inaccurate in many cases. Please do not rely on this email information
 # without verification.
-alexivkin: alexivkin!users.noreply.github.com
-	Prolifics until 2015-03-01
-	Blue Bay from 2015-03-01 until 2017-10-01
-	Checkmarx from 2017-10-01 until 2018-09-01
-	Eclypsium from 2018-09-01
 alexjfisher: alex!linfratech.co.uk, alexjfisher!users.noreply.github.com
 	Independent until 2015-06-01
 	Pershing Square from 2015-06-01 until 2015-08-01
@@ -14517,10 +14512,11 @@ benlaurie: ben!links.org, benlaurie!users.noreply.github.com
 	The FreeBSD until 2019-01-01
 	Google LLC from 2019-01-01
 benldrmn: benldrmn!users.noreply.github.com
-	Independent until 2017-03-01
+	Independent until 2016-09-01
+	Roomer Travel from 2016-09-01 until 2017-03-01
 	International Business Machines Corporation from 2017-03-01 until 2018-10-01
 	SQream from 2018-10-01 until 2020-09-01
-	SQream from 2020-09-01
+	Fireblocks from 2020-09-01
 benlemasurier: ben!crypt.ly
 	DigitalOcean
 benlesh: ben!benlesh.com, selvaganeshbsg!gmail.com
@@ -23700,3 +23696,10 @@ cezarsa: cezarsa!users.noreply.github.com
 	tsuru
 cezarygerard: cezarygerard!users.noreply.github.com, czawadka!google.com
 	Google LLC
+cezaryzukowski: c.zukowski!samsung.com, cezaryzukowski!users.noreply.github.com
+	Independent until 2016-01-01
+	Independent from 2016-01-01 until 2018-08-01
+	Samsung Electronics Co. Ltd. from 2018-08-01 until 2022-08-01
+	IQVIA from 2022-08-01
+cfallin: 2212362272!qq.com, 875499765!qq.com, cfallin!c1f.net, cfallin!google.com, rodrigo!correaecastro.com.br
+	Independent

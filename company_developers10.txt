@@ -2,10 +2,6 @@
 # If you see an error, please update developers_affiliations.txt and this file will be fixed
 # when regenerated.
 #be:
-QUANTA Foundation Ltd:
-	guessi: guessi!gmail.com, guessi!users.noreply.github.com until 2016-08-01
-	michaelkacher: michaelkacher!users.noreply.github.com from 2016-06-01 until 2018-09-01
-	sakshamkatiyar: saksham0katiyar!gmail.com from 2018-07-01 until 2019-05-01
 QUANTULA GROUP:
 	keymone: keymone!gmail.com, keymone!users.noreply.github.com from 2014-04-01
 QUEST:
@@ -4518,6 +4514,7 @@ Red Hat Inc.:
 	devarshshah15: devarshshah98!gmail.com from 2020-05-01 until 2020-08-01
 	devguyio: Abd4llA!users.noreply.github.com, aabdelre!redhat.com, ahmed.abdalla!sap.com, eng.a.abdalla!gmail.com from 2020-04-30
 	dewan-ahmed: dewan-ahmed!users.noreply.github.com from 2020-09-01
+	dfajmon: dfajmon!redhat.com, dfajmon!users.noreply.github.com, dfajmon99!gmail.com from 2022-07-01
 	dfarrell07: dfarrell!redhat.com, dfarrell07!users.noreply.github.com, kevin.gillieron!zoho.com
 	dghubble: dghubble!gmail.com, dghubble!users.noreply.github.com from 2015-11-01 until 2018-02-01
 	dgibson: david!gibson.dropbear.id.au, dgibson!users.noreply.github.com
@@ -9336,6 +9333,8 @@ Room:
 	kcking: kcking!users.noreply.github.com from 2020-06-01
 RoomIt:
 	AlecBruns: AlecBruns!users.noreply.github.com from 2017-01-01 until 2019-07-01
+Roomer Travel:
+	benldrmn: benldrmn!users.noreply.github.com from 2016-09-01 until 2017-03-01
 Roomi:
 	sinkr: sinkr!users.noreply.github.com from 2018-05-01 until 2022-01-01
 Rooms To Go:
@@ -11950,7 +11949,7 @@ SQUGL:
 SQr Infotech:
 	stephenmasih: stephenmasih218!gmail.com from 2018-12-01 until 2019-07-01
 SQream:
-	benldrmn: benldrmn!users.noreply.github.com from 2018-10-01 until 2020-09-01, from 2020-09-01
+	benldrmn: benldrmn!users.noreply.github.com from 2018-10-01 until 2020-09-01
 SR:
 	RobertLemmens: RobertLemmens!users.noreply.github.com, eksit!pm.me from 2016-05-01 until 2020-01-01
 SRC:

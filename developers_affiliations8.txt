@@ -5,17 +5,6 @@
 # Note that email addresses below are "best effort" and are out-of-date
 # or inaccurate in many cases. Please do not rely on this email information
 # without verification.
-ofaaland: faaland1!llnl.gov, ofaaland!users.noreply.github.com
-	Lawrence Livermore National Laboratory (LLNL)
-ofaz: ofaz!users.noreply.github.com
-	Independent until 2017-06-01
-	MAX KELSEN PTY. LTD. from 2017-06-01
-ofcourseican: ofcourseican!users.noreply.github.com
-	chemmedia AG until 2015-12-01
-	Staffbase from 2015-12-01
-ofek: ofek!users.noreply.github.com, ofekmeister!gmail.com
-	Independent until 2017-12-01
-	Datadog Inc from 2017-12-01
 ofelix03: ofelix03!gmail.com
 	Independent until 2016-08-01
 	The Quantum Group from 2016-08-01 until 2023-07-01
@@ -23675,3 +23664,10 @@ schickling: schickling.j!gmail.com
 	Prisma from 2016-04-01
 schiederme: maximilian.schieder!posteo.net
 	Independent
+schiele: rschiele!gmail.com
+	Nokia Corporation
+schischi: adrien+dev!schischi.me
+	London School of Economics and Political Science until 2016-02-01
+	NVIDIA Corporation from 2016-02-01 until 2016-05-01
+	Google LLC from 2016-05-01 until 2016-12-01
+	Meta Platforms Inc. from 2016-12-01

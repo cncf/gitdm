@@ -5,14 +5,6 @@
 # Note that email addresses below are "best effort" and are out-of-date
 # or inaccurate in many cases. Please do not rely on this email information
 # without verification.
-erkanzileli: erkanzileli!gmail.com, erkanzileli!users.noreply.github.com
-	Independent until 2017-07-01
-	Ottoo from 2017-07-01 until 2017-08-01
-	Independent from 2017-08-01 until 2018-06-01
-	Kalderasoft from 2018-06-01 until 2019-05-01
-	YeniHayat Bilişim Teknolojileri from 2019-05-01 until 2019-11-01
-	Proente from 2019-11-01 until 2020-06-01
-	Trendyol Group from 2020-06-01
 erkist: erkist!users.noreply.github.com
 	Ericsson until 2017-11-01
 	Volvo from 2017-11-01 until 2020-11-01
@@ -18665,11 +18657,11 @@ ilanpillemer: ilan.pillemer!gmail.com, ilanpillemer!users.noreply.github.com
 ilantayari: ilant!mellanox.com
 	Mellanox
 ildar-safarov: ildar-safarov!users.noreply.github.com
-	YANDEX LLC until 2019-01-01
-	Joompay from 2019-01-01 until 2021-01-01
+	YANDEX LLC until 2019-10-01
+	Joompay from 2019-10-01 until 2021-01-01
 	YANDEX LLC from 2021-01-01 until 2022-01-01
-	Independent from 2022-01-01 until 2022-10-01
-	SpaceX from 2022-10-01 until 2026-07-01
+	Independent from 2022-01-01 until 2025-10-01
+	SpaceX from 2025-10-01 until 2026-07-01
 	Reflection from 2026-07-01
 ildikov: ildiko!openstack.org, ildiko.vancsa!ericsson.com, ildiko.vancsa!gmail.com, ildikov!users.noreply.github.com
 	Ericsson until 2016-07-01
@@ -23837,3 +23829,13 @@ jaymiracola: jaymiracola!users.noreply.github.com
 	Upbound from 2024-05-01
 jayofdoom: adamevin!redhat.com, jay!jvf.cc
 	Rackspace
+jayonthenet: jayonthenet!users.noreply.github.com
+	CoCoNet until 2014-04-01
+	viadee from 2014-04-01 until 2017-07-01
+	Microsoft Corporation from 2017-07-01 until 2018-10-01
+	Pivotal from 2018-10-01 until 2020-10-01
+	VMware Tanzu from 2020-10-01 until 2021-09-01
+	Redis from 2021-09-01 until 2022-10-01
+	Humanitec from 2022-10-01
+jaypaddy: jaypaddy!users.noreply.github.com
+	Microsoft Corporation

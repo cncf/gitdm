@@ -5,13 +5,6 @@
 # Note that email addresses below are "best effort" and are out-of-date
 # or inaccurate in many cases. Please do not rely on this email information
 # without verification.
-cezaryzukowski: c.zukowski!samsung.com, cezaryzukowski!users.noreply.github.com
-	Independent until 2016-01-01
-	Independent from 2016-01-01 until 2018-08-01
-	Samsung Electronics Co. Ltd. from 2018-08-01 until 2022-08-01
-	IQVIA from 2022-08-01
-cfallin: 2212362272!qq.com, 875499765!qq.com, cfallin!c1f.net, cfallin!google.com, rodrigo!correaecastro.com.br
-	Independent
 cfarquhar: cfarquhar!cfarquhar.com, cfarquhar!users.noreply.github.com
 	Rackspace
 cfarrend: cfarrend!users.noreply.github.com, chris.farrenden!domain.com.au
@@ -13352,8 +13345,9 @@ dezmodue: dezmodue!users.noreply.github.com, s.sciarrati!gmail.com
 	Meltwater News US Inc. from 2015-06-01
 df7cb: cb!df7cb.de, df7cb!users.noreply.github.com
 	Independent
-dfajmon: dfajmon!users.noreply.github.com, dfajmon!redhat.com, dfajmon99!gmail.com
-	Red Hat from 2022-07-01
+dfajmon: dfajmon!redhat.com, dfajmon!users.noreply.github.com, dfajmon99!gmail.com
+	Independent until 2022-07-01
+	Red Hat Inc. from 2022-07-01
 dfang: df1228!gmail.com, dfang!users.noreply.github.com
 	Ekohe International Limited
 dfarr: dfarr!users.noreply.github.com, dfarr219!gmail.com
@@ -23755,3 +23749,11 @@ erkanerol: erkanerol!users.noreply.github.com, erkanerol92!gmail.com, jharaphula
 	Independent until 2015-06-01
 	Netaş Telekomünikasyon A.Ş. from 2015-06-01 until 2017-12-01
 	SAP from 2017-12-01
+erkanzileli: erkanzileli!gmail.com, erkanzileli!users.noreply.github.com
+	Independent until 2017-07-01
+	Ottoo from 2017-07-01 until 2017-08-01
+	Independent from 2017-08-01 until 2018-06-01
+	Kalderasoft from 2018-06-01 until 2019-05-01
+	YeniHayat Bilişim Teknolojileri from 2019-05-01 until 2019-11-01
+	Proente from 2019-11-01 until 2020-06-01
+	Trendyol Group from 2020-06-01
