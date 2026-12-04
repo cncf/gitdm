@@ -5,6 +5,15 @@
 # Note that email addresses below are "best effort" and are out-of-date
 # or inaccurate in many cases. Please do not rely on this email information
 # without verification.
+alexisvincent: alexisjohnvincent!gmail.com, alexisvincent!users.noreply.github.com
+	Independent
+alexiswl: alexis.lucattini!umccr.org
+	Independent
+alexivkin: alexivkin!users.noreply.github.com
+	Prolifics until 2015-03-01
+	Blue Bay from 2015-03-01 until 2017-10-01
+	Checkmarx from 2017-10-01 until 2018-09-01
+	Eclypsium from 2018-09-01
 alexjfisher: alex!linfratech.co.uk, alexjfisher!users.noreply.github.com
 	Independent until 2015-06-01
 	Pershing Square from 2015-06-01 until 2015-08-01
@@ -4808,8 +4817,7 @@ anishesg: anishesg!users.noreply.github.com
 	NASA Ames Research Center from 2024-09-01 until 2024-11-01
 	Independent from 2024-11-01 until 2025-05-01
 	Amazon from 2025-05-01 until 2025-08-01
-	UniversalAGI from 2025-08-01 until 2025-11-01
-	Independent from 2025-11-01 until 2026-06-01
+	Independent from 2025-08-01 until 2026-06-01
 	Microsoft Corporation from 2026-06-01 until 2026-08-01
 	Independent from 2026-08-01 until 2026-11-01
 	Optiver from 2026-11-01
@@ -8345,7 +8353,7 @@ arthurnowak: arthurnowak!users.noreply.github.com
 	407 ETR
 arthurpi: arthurpi!users.noreply.github.com
 	ETNA until 2015-02-01
-	Cybedroïd from 2015-02-01 until 2015-09-01
+	Cybedroid from 2015-02-01 until 2015-09-01
 	Shot Scope from 2015-09-01 until 2017-07-01
 	Independent from 2017-07-01 until 2018-01-01
 	Fenix from 2018-01-01 until 2019-02-01
@@ -15206,10 +15214,9 @@ bg451: bg!lightstep.com, bg451!users.noreply.github.com, brandon.gonzalez.451!gm
 	Iron.io Inc. from 2014-08-01 until 2015-09-01
 	LightStep Inc. from 2015-09-01
 bgaff: bgaff!users.noreply.github.com
-	Apache until 2015-07-01
-	LinkedIn from 2015-07-01 until 2016-06-01
-	Independent from 2016-06-01 until 2017-04-01
-	Google LLC from 2017-04-01
+	Independent until 2017-04-01
+	LinkedIn from 2017-04-01 until 2017-06-01
+	Google LLC from 2017-06-01
 bgagnon: bgagnon!users.noreply.github.com
 	Ubisoft
 bgaifullin: bgaifullin!users.noreply.github.com
@@ -20271,6 +20278,7 @@ bugoverdose: bugoverdose!users.noreply.github.com, jwjeong96!gmail.com
 	Independent from 2022-11-01 until 2023-02-01
 	Devsisters Corp from 2023-02-01
 bugra-gedik-nv: bugra-gedik-nv!users.noreply.github.com
+	Independent until 2024-11-25
 	NVIDIA Corporation from 2024-11-25
 bugsbunnyshah: bugsbunnyshah!users.noreply.github.com
 	International Business Machines Corporation until 2016-11-01
@@ -22491,11 +22499,8 @@ carwynmoore: carwyn!moorenz.com, carwynmoore!users.noreply.github.com
 caryyu: 343194291!qq.com, caryyu!users.noreply.github.com
 	WeWork Companies LLC
 carzh: carolinezhu!google.com
-	Independent until 2020-03-01
-	FutureScape from 2020-03-01 until 2021-05-01
-	Independent from 2021-05-01 until 2021-07-01
-	Best Buy from 2021-07-01 until 2022-01-01
-	Independent from 2022-01-01 until 2022-07-01
+	Independent until 2022-05-01
+	Microsoft Corporation from 2022-05-01 until 2022-07-01
 	Independent from 2022-07-01 until 2023-01-01
 	Microsoft Corporation from 2023-01-01 until 2025-10-01
 	Google LLC from 2025-10-01
@@ -23698,16 +23703,3 @@ cezar-guimaraes: cezar-guimaraes!users.noreply.github.com
 cezarneaga: cezarneaga!users.noreply.github.com
 	Impact Hub Vienna until 2015-09-01
 	Citizen Next from 2015-09-01
-cezarsa: cezarsa!gmail.com
-	Globo
-cezarsa: cezarsa!users.noreply.github.com
-	tsuru
-cezarygerard: cezarygerard!users.noreply.github.com, czawadka!google.com
-	Google LLC
-cezaryzukowski: c.zukowski!samsung.com, cezaryzukowski!users.noreply.github.com
-	Independent until 2016-01-01
-	Independent from 2016-01-01 until 2018-08-01
-	Samsung Electronics Co. Ltd. from 2018-08-01 until 2022-08-01
-	IQVIA from 2022-08-01
-cfallin: 2212362272!qq.com, 875499765!qq.com, cfallin!c1f.net, cfallin!google.com, rodrigo!correaecastro.com.br
-	Independent

@@ -233,9 +233,7 @@
 	ION Mobility from 2024-06-01 until 2024-09-01
 	Independent from 2024-09-01 until 2024-11-01
 	KinetixPro from 2024-11-01 until 2025-02-01
-	SLB from 2025-02-01 until 2025-09-01
-	Independent from 2025-09-01 until 2025-11-01
-	StraitsX from 2025-11-01
+	Independent from 2025-02-01
 0yi0: 0yi0!users.noreply.github.com, yi!secondstate.io
 	Second State
 100mik: 100mik!users.noreply.github.com
@@ -4081,8 +4079,11 @@ AnitaErnszt: AnitaErnszt!users.noreply.github.com
 AnitaNayak: AnitaNayak!users.noreply.github.com
 	International Business Machines Corporation
 Anjali05: Anjali05!users.noreply.github.com
-	Independent until 2016-04-01
-	Google LLC from 2016-04-01 until 2016-08-01
+	Independent until 2015-05-01
+	Google LLC from 2015-05-01 until 2015-08-01
+	Independent from 2015-08-01 until 2016-01-01
+	Cisco Systems Inc. from 2016-01-01 until 2016-06-01
+	Google LLC from 2016-06-01 until 2016-08-01
 	Cisco Systems Inc. from 2016-08-01 until 2018-06-01
 	Independent from 2018-06-01 until 2021-05-01
 	Microsoft Corporation from 2021-05-01 until 2021-08-01
@@ -14647,7 +14648,8 @@ HaiNguyenPham: hai.pham.ud!renesas.com
 Haihan-Jiang: Haihan-Jiang!users.noreply.github.com
 	Independent until 2025-01-01
 	Meta Platforms Inc. from 2025-01-01 until 2026-01-01
-	SHEIN from 2026-01-01
+	SHEIN from 2026-01-01 until 2026-11-01
+	Bytedance Ltd from 2026-11-01
 HaikunWang: haikun.wang!freescale.com
 	Freescale
 Haim-Barilan: Haim-Barilan!users.noreply.github.com
@@ -23671,6 +23673,3 @@ Miles-Garnsey: Miles-Garnsey!users.noreply.github.com
 	Nod from 2018-09-01 until 2019-12-01
 	Atreus from 2019-12-01 until 2020-10-01
 	DataStax Inc. from 2020-10-01
-MilesChou: MilesChou!users.noreply.github.com
-	ifalo艾法諾科技有限公司 until 2016-05-01
-	104 Corporation from 2016-05-01

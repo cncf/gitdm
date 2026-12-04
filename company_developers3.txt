@@ -2,6 +2,12 @@
 # If you see an error, please update developers_affiliations.txt and this file will be fixed
 # when regenerated.
 #be:
+ClearStory Data:
+	jwhitlark: jwhitlark!users.noreply.github.com from 2016-03-01 until 2018-05-01
+ClearTax:
+	atulaggarwal: atulaggarwal!users.noreply.github.com
+	kunjee17: kunjee17!users.noreply.github.com from 2017-06-01 until 2018-01-01
+	shashankn91: nagamalla.shashank50!gmail.com, shashankn91!users.noreply.github.com from 2016-03-01 until 2017-12-01
 ClearTrail:
 	abhimanyunagrath: abhimanyunagrath!users.noreply.github.com until 2015-08-01
 ClearVoice:
@@ -1135,7 +1141,7 @@ Cloudflare Inc:
 	javierguerragiraldez: javier!guerrag.com
 	jibi: jibi!users.noreply.github.com, me!jibi.io from 2020-10-01 until 2021-01-01
 	jpeach: jpeach!apache.org, jpeach!users.noreply.github.com from 2022-03-01
-	jseba: jseba!users.noreply.github.com from 2021-02-01
+	jseba: jseba!users.noreply.github.com from 2021-02-01 until 2026-05-01
 	keepclean: keepclean!users.noreply.github.com from 2018-09-01 until 2019-09-01
 	kentonv: karthicoracle!gmail.com, kenton!cloudflare.com, kenton!sandstorm.io
 	kerolasa: kerolasa!iki.fi, kerolasa!users.noreply.github.com
@@ -1580,7 +1586,7 @@ Cockroach Labs:
 	mgoddard: mgoddard!users.noreply.github.com from 2020-06-01
 	mjibson: matt.jibson!gmail.com, mjibson!users.noreply.github.com
 	nvanbenschoten: nvanbenschoten!gmail.com, nvanbenschoten!users.noreply.github.com
-	pawalt: pawalt!users.noreply.github.com, pwpon500!gmail.com from 2021-06-01 until 2021-08-01, from 2022-08-01 until 2024-06-01
+	pawalt: pawalt!users.noreply.github.com, pwpon500!gmail.com from 2022-08-01 until 2024-06-01
 	petermattis: peter!cockroachlabs.com, petermattis!gmail.com, petermattis!users.noreply.github.com
 	poopoothegorilla: poopoothegorilla!users.noreply.github.com from 2018-11-01
 	ridwanmsharif: ridwanmsharif!users.noreply.github.com from 2018-09-01 until 2018-12-01, from 2019-05-01 until 2019-08-01
@@ -2320,7 +2326,6 @@ Coding Ninjas:
 	jigyasak05: jigyasakhaneja05!gmail.com from 2019-05-01 until 2019-09-01
 	joker00777: joker00777!users.noreply.github.com from 2020-02-01 until 2020-06-01
 	mananmongia: mananmongia!users.noreply.github.com from 2018-09-01 until 2018-12-01
-	rajatgoel: rajatgoel!users.noreply.github.com from 2019-08-01 until 2019-12-01
 	rushikeshsuryawanshi: rushikeshsuryawanshi!users.noreply.github.com, suryawanshirushikesh90!gmail.com from 2021-10-01 until 2021-11-01
 	sagarpreet-chadha: sagarpreet-chadha!users.noreply.github.com from 2018-01-01 until 2018-04-01, from 2018-07-01 until 2018-09-01
 	shyamjalan: shyamjalan!users.noreply.github.com, shyamjalan.bitmesra!gmail.com from 2018-09-01 until 2019-01-01
@@ -2955,6 +2960,7 @@ Colruyt Group:
 	dkooll: dkooll!users.noreply.github.com from 2022-08-01 until 2023-02-01
 Colt Telecom Services AG:
 	asosso: asosso!users.noreply.github.com, info!andreasosso.com from 2015-10-01 until 2016-02-01
+	ernado: ar!gortc.io, ernado!users.noreply.github.com from 2020-11-01 until 2021-08-01
 	pablomh: pablomh!redhat.com until 2015-06-01
 	rcranganu: rcranganu!users.noreply.github.com until 2014-10-01
 Colu:
@@ -2988,6 +2994,7 @@ Comarch S.A.:
 	MarcinKruszynski: MarcinKruszynski!users.noreply.github.com
 	agabrys: agabrys!users.noreply.github.com until 2016-01-01
 	bsponge: bsponge!users.noreply.github.com from 2021-07-01 until 2021-09-01
+	ernado: ar!gortc.io, ernado!users.noreply.github.com from 2018-10-01 until 2020-11-01
 	gorylpe: p.przestrzelski!pm.me from 2017-12-01 until 2018-02-01
 	koriit-kontakt: a.stelmaczonek!kontakt.io from 2015-07-01 until 2018-12-01
 	lmonkiewicz: lmonkiewicz!users.noreply.github.com from 2016-03-01 until 2016-07-01
@@ -4835,6 +4842,8 @@ Coratum:
 	HeadClot: HeadClot!users.noreply.github.com from 2020-07-01
 Corcentric:
 	baijuglad: baijuglad!users.noreply.github.com from 2023-11-01
+Corcus:
+	lpfhs: lpfhs!users.noreply.github.com from 2019-12-01 until 2020-03-01
 Cord.DJ:
 	Rikarin: rene!cincura.eu from 2022-10-01 until 2023-12-01
 Cordial:
@@ -6618,7 +6627,7 @@ Cybage Software:
 	gauravgahlot: gauravgahlot!users.noreply.github.com, ggahlot!infracloud.io from 2015-08-01 until 2019-08-01
 Cybaze SpA:
 	djcenox: djcenox!users.noreply.github.com from 2019-01-01 until 2020-10-01
-Cybedroïd:
+Cybedroid:
 	arthurpi: arthurpi!users.noreply.github.com from 2015-02-01 until 2015-09-01
 Cyber:
 	slayer321: slayer321!users.noreply.github.com from 2021-03-01 until 2021-05-01
@@ -9094,7 +9103,6 @@ DataPhi Labs:
 	su225: su225!users.noreply.github.com from 2015-05-01 until 2015-07-01
 DataRobot:
 	4dahalibut: 4dahalibut!users.noreply.github.com from 2019-04-01
-	YaroslavLitvinov: YaroslavLitvinov!users.noreply.github.com from 2017-12-01 until 2018-03-01
 	alamb: andrew!nerdnetworks.org until 2020-05-01
 	artem-panchenko: apanchenko!mirantis.com, artem!panchenko.email, artem-panchenko!users.noreply.github.com, artem.panchenko!datarobot.com from 2017-07-01
 	aslisabanci: aslisabanci!users.noreply.github.com from 2021-10-01
@@ -12386,6 +12394,8 @@ Digital Dimension - Econocom:
 	manusa: 1145025490!qq.com, manusa!users.noreply.github.com from 2017-06-01 until 2019-02-01
 Digital Dock:
 	gdidok: gdidok!users.noreply.github.com until 2017-03-01
+Digital Dye:
+	rajatgoel: rajatgoel!users.noreply.github.com from 2018-11-01 until 2020-03-01
 Digital Extremes:
 	Renanh: Renanh!users.noreply.github.com, Renanh.Lima!gmail.com from 2020-07-01
 Digital Faction:
@@ -13135,7 +13145,7 @@ DocPlanner:
 	adborroto: adborroto!users.noreply.github.com from 2019-10-01
 	ishioni: ishioni!users.noreply.github.com from 2019-04-01
 	ivanaguilario: ivanaguilario!users.noreply.github.com from 2023-06-01 until 2023-09-01
-	xoanmm: xoanmm!users.noreply.github.com from 2021-09-01
+	xoanmm: xoanmallon!gmail.com, xoanmm!users.noreply.github.com from 2021-09-01 until 2022-12-01
 DocSystem:
 	yamilurbina: hello!yamilurbina.com, yamilurbina!users.noreply.github.com until 2014-04-01
 DocTalk:
@@ -16002,22 +16012,3 @@ ESW Capital:
 ESYLUX:
 	Xcalizorz: Xcalizorz!users.noreply.github.com from 2017-03-01 until 2018-03-01
 	zadjadr: zadjadr!users.noreply.github.com from 2017-03-01 until 2018-03-01
-ETAL LIMITED:
-	Rania-Bojar: Rania-Bojar!users.noreply.github.com from 2018-08-01 until 2019-02-01
-	Transmitt0r: Transmitt0r!users.noreply.github.com from 2019-09-01
-	d-gol: d-gol!users.noreply.github.com, dejan.golubovic.27!gmail.com from 2016-10-01 until 2017-07-01
-	dpisanu: dpisanu!users.noreply.github.com
-	dzmitry-lahoda: Dzmitry.Lahoda!gmail.com, dzmitry-lahoda!users.noreply.github.com from 2017-10-01 until 2018-10-01
-	fipro78: fipro78!users.noreply.github.com from 2022-05-01
-	frank-bee: 275327+frank-bee!users.noreply.github.com, frank-bee!users.noreply.github.com until 2018-09-01
-	jonathanrainer: jonathanrainer!users.noreply.github.com from 2015-06-01 until 2015-09-01
-ETD Solutions:
-	jbanety: jbanety!users.noreply.github.com
-ETECSA:
-	azamora-zsc: azamora-zsc!users.noreply.github.com until 2016-05-01
-ETECTURE:
-	denrolya: denrolya!gmail.com, denrolya!users.noreply.github.com from 2018-11-01 until 2019-02-01
-ETERNAL COMPANY:
-	enjeck: enjeck!users.noreply.github.com from 2018-08-01 until 2018-11-01
-ETF Securities by WisdomTree:
-	samirmajen: samirmajen!users.noreply.github.com from 2017-11-01 until 2020-01-01
