@@ -547,7 +547,8 @@ chao-p: chao-p!users.noreply.github.com, chao.p.peng!intel.com, chao.p.peng!linu
 chao007: chao007!users.noreply.github.com
 	Red Hat Inc.
 chaochn47: chaochn47!users.noreply.github.com
-	Amazon
+	Amazon until 2026-02-09
+	NVIDIA Corporation from 2026-02-09
 chaodaiG: 45011425+chaodaig!users.noreply.github.com, chaodai!google.com, chaodaiG!users.noreply.github.com
 	Independent until 2017-05-01
 	Microsoft Corporation from 2017-05-01 until 2018-11-01
@@ -12072,6 +12073,8 @@ deepu105: cro.wicked!gmail.com, deepu.k.sasidharan!gmail.com, deepu105!users.nor
 	XebiaLabs from 2016-11-01 until 2020-02-01
 	Adyen from 2020-02-01 until 2021-09-01
 	Okta Inc. from 2021-09-01
+deepujain: deepujain!users.noreply.github.com
+	NVIDIA Corporation from 2024-03-25
 deepuyadav004: deepuyadav004!users.noreply.github.com
 	Independent
 deepy: alexander.nordlund!cinnober.com, deep.alexander!gmail.com, deepy!users.noreply.github.com
@@ -13363,6 +13366,8 @@ dfateyev: denis!fateyev.com, dfateyev!users.noreply.github.com
 	Jelastic Multi-Cloud PaaS from 2016-04-01
 dfawley: dfawley!google.com, dfawley!users.noreply.github.com
 	Google LLC
+dfeigin-nv: dfeigin-nv!users.noreply.github.com
+	NVIDIA Corporation from 2025-10-26
 dfeldman: dfeldman!users.noreply.github.com, dfeldman.mn!gmail.com
 	Symantec Corporation until 2015-01-01
 	Veritas Technologies LLC from 2015-01-01 until 2018-05-01
@@ -15985,7 +15990,8 @@ dmitryzykov: dmitryzykov!users.noreply.github.com, i!dmizyk.com
 dmitsh: dmitry.shmulevich!sysdig.com, dmitsh!users.noreply.github.com
 	Broadcom Corporation until 2015-02-01
 	Microsoft Corporation from 2015-02-01 until 2019-04-01
-	Sysdig Inc. from 2019-04-01
+	Sysdig Inc. from 2019-04-01 until 2022-11-28
+	NVIDIA Corporation from 2022-11-28
 dmizelle: dmizelle!users.noreply.github.com
 	ARINC until 2018-07-01
 	Peloton Technology Inc from 2018-07-01
