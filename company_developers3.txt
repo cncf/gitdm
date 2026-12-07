@@ -2,6 +2,9 @@
 # If you see an error, please update developers_affiliations.txt and this file will be fixed
 # when regenerated.
 #be:
+ClearStory:
+	aaron-kasten: aaron-kasten!users.noreply.github.com until 2015-01-01
+	jayceebernardino: jayceebernardino!users.noreply.github.com from 2015-05-01 until 2019-04-01
 ClearStory Data:
 	jwhitlark: jwhitlark!users.noreply.github.com from 2016-03-01 until 2018-05-01
 ClearTax:
@@ -1111,6 +1114,7 @@ Cloudflare Inc:
 	ahrex: ahrex!users.noreply.github.com from 2015-10-01
 	amckinley: amckinley!users.noreply.github.com until 2014-09-01
 	arthurfabre: afabre!cloudflare.com, arthur!arthurfabre.com, arthurfabre!users.noreply.github.com from 2018-01-01
+	benbuzbee: benbuzbee!users.noreply.github.com from 2021-01-01 until 2024-01-01, from 2026-07-01
 	bharatnc: bharatnc!gmail.com, bharatnc!users.noreply.github.com from 2018-02-01
 	bobrik: bobrik!users.noreply.github.com, ibobrik!gmail.com, ivan!cloudflare.com
 	brk0v: brk0v!users.noreply.github.com from 2017-11-01

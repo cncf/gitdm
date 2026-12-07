@@ -5,6 +5,18 @@
 # Note that email addresses below are "best effort" and are out-of-date
 # or inaccurate in many cases. Please do not rely on this email information
 # without verification.
+cewood: cewood!users.noreply.github.com
+	hipages until 2015-02-01
+	SiteMinder from 2015-02-01 until 2015-05-01
+	Atlassian from 2015-05-01 until 2016-08-01
+	Independent from 2016-08-01 until 2016-09-01
+	Rocket Internet SE from 2016-09-01 until 2018-02-01
+	Ververica | Original creators of Apache Flink® from 2018-02-01 until 2019-06-01
+	Container Solutions BV from 2019-06-01
+cexbrayat: cedric!ninja-squad.com, cexbrayat!users.noreply.github.com
+	Ninja Squad
+cezar-guimaraes: cezar-guimaraes!users.noreply.github.com
+	Microsoft Corporation
 cezarneaga: cezarneaga!users.noreply.github.com
 	Impact Hub Vienna until 2015-09-01
 	Citizen Next from 2015-09-01
@@ -5252,6 +5264,8 @@ consideRatio: consideRatio!users.noreply.github.com, erik.i.sundell!gmail.com
 	IT-GymnasietIT from 2016-10-01 until 2018-06-01
 	Mattermost from 2018-06-01 until 2020-04-01
 	Sundell from 2020-04-01
+const86: const86!users.noreply.github.com
+	Independent
 constcrist: const.crist!googlemail.com
 	Oracle America Inc. until 2019-01-01
 	EMnify from 2019-01-01
@@ -12950,6 +12964,13 @@ dev-drprasad: dev-drprasad!users.noreply.github.com
 	Capillary from 2018-10-01 until 2019-08-01
 	Swiggy from 2019-08-01 until 2021-02-01
 	Tekion from 2021-02-01
+dev-slatto: dev-slatto!users.noreply.github.com
+	Independent until 2016-08-01
+	Elvebakken videregående skole from 2016-08-01 until 2018-06-01
+	Eika from 2018-06-01 until 2020-08-01
+	Trippel-M from 2020-08-01 until 2021-08-01
+	Favrit from 2021-08-01 until 2023-10-01
+	Amazon from 2023-10-01
 dev-zero: dev-zero!users.noreply.github.com
 	Gentoo Linux until 2018-01-01
 	Independent from 2018-01-01
@@ -23739,19 +23760,3 @@ erikxiv: github!erikxiv.com
 	Schibsted Media Group from 2017-01-01
 erikzaadi: erik.zaadi!gmail.com
 	BigPanda
-erikzielke: erikzielke!hotmail.com
-	Responsfabrikken until 2016-07-01
-	LINK Mobility from 2016-07-01 until 2019-03-01
-	Netcompany from 2019-03-01
-erimatnor: erimatnor!users.noreply.github.com
-	Spotify AB until 2014-05-01
-	Timescale from 2014-05-01
-erinboyd: eboyd!redhat.com, erinboyd!users.noreply.github.com
-	Red Hat Inc. until 2020-09-01
-	Apple Inc. from 2020-09-01 until 2022-02-01
-	Red Hat Inc. from 2022-02-01
-eripa: eric!ripa.io, eripa!users.noreply.github.com
-	Demonware
-erismaster: admin!erismaster.com, dcampau!vmware.com, dcampau1!gmail.com, erismaster!users.noreply.github.com, urossla!gmail.com
-	Independent until 2020-05-17
-	VMware Inc. from 2020-05-17
