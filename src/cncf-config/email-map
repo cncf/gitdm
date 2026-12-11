@@ -555,6 +555,7 @@
 126344+jawi!users.noreply.github.com Apache < 2019-05-01
 126344+jawi!users.noreply.github.com Relitech
 12664976+yt3liu!users.noreply.github.com Google LLC
+12667373+eblau!users.noreply.github.com Independent
 1269749956!qq.com NotFound
 12708785!qq.com CNCF
 12708785!qq.com Independent < 2017-11-01
@@ -1346,6 +1347,7 @@
 2292245+fwilhe!users.noreply.github.com SAP
 229453617+korniltsev-grafanista!users.noreply.github.com Grafana Labs
 229453617+korniltsev-grafanista!users.noreply.github.com Independent < 2023-05-01
+229748294+krrish175-byte!users.noreply.github.com Independent
 229985674+oleg-kozlyuk-grafana!users.noreply.github.com Grafana Labs
 229985674+oleg-kozlyuk-grafana!users.noreply.github.com Independent < 2025-09-01
 22dm!users.noreply.github.com Bytedance Ltd
@@ -1526,6 +1528,7 @@
 2726165601!qq.com Inspur Group
 272700767!qq.com Independent
 272700767!qq.com Institute of Software Chinese Academy of Science < 2017-10-28
+272889408+eblau-eng!users.noreply.github.com Google LLC
 272909106!users.noreply.github.com NotFound
 273452415!qq.com Red Hat Inc.
 2744323!qq.com Huawei Technologies Co. Ltd
@@ -12688,8 +12691,10 @@ JPRbrs!users.noreply.github.com Eurofins < 2016-03-01
 JPRbrs!users.noreply.github.com The Workshop
 JPRbrs!users.noreply.github.com Tuware < 2018-09-01
 JPVenson!users.noreply.github.com Independent
-JPZ13!users.noreply.github.com Docker Inc.
+JPZ13!users.noreply.github.com Docker Inc. < 2019-03-01
 JPZ13!users.noreply.github.com Independent < 2017-04-01
+JPZ13!users.noreply.github.com Independent < 2020-03-01
+JPZ13!users.noreply.github.com Pipekit
 JParkinson1991!users.noreply.github.com Rural Insurance
 JPedro2!users.noreply.github.com Cisco Systems Inc. < 2021-11-01
 JPedro2!users.noreply.github.com Daimler AG < 2015-09-01
@@ -43562,7 +43567,8 @@ anoshanj!users.noreply.github.com WSO2 Inc. < 2024-05-01
 anoshbhakare064!gmail.com GirlScript Foundation
 anoshbhakare064!gmail.com Independent < 2022-02-01
 anoshbhakare064!gmail.com Zilliz < 2022-03-01
-anoshindx!gmail.com Splunk Inc.
+anoshindx!gmail.com ResolveAI
+anoshindx!gmail.com Splunk Inc. < 2026-11-30
 anost1986!gmail.com AT&T Services Inc.
 anost1986!gmail.com Mirantis Inc. < 2020-06-01
 anotherandi!users.noreply.github.com NotFound
@@ -65307,6 +65313,8 @@ cappellinsamuele!users.noreply.github.com NotFound
 cappuccinonyy!users.noreply.github.com NotFound
 cappyzawa!yahoo.ne.jp ArkEdge
 capr1sna!users.noreply.github.com NotFound
+capraroriccardo!gmail.com Independent < 2026-11-01
+capraroriccardo!gmail.com Pipekit
 capri-xiyue!users.noreply.github.com NotFound
 capri914!users.noreply.github.com NotFound
 caproven!users.noreply.github.com Independent < 2020-05-01
@@ -81174,7 +81182,8 @@ dano0b!users.noreply.github.com comdirect < 2017-07-01
 dano0b!users.noreply.github.com iglu
 danopia!users.noreply.github.com Forto
 danopia!users.noreply.github.com Scopely Inc < 2020-05-01
-danoshin!splunk.com Splunk Inc.
+danoshin!splunk.com ResolveAI
+danoshin!splunk.com Splunk Inc. < 2026-11-30
 danothom!users.noreply.github.com NotFound
 danotrampus!users.noreply.github.com NotFound
 danp!users.noreply.github.com Heroku Inc.
@@ -81533,6 +81542,7 @@ darkn3rd!users.noreply.github.com Independent < 2019-04-01
 darkn3rd!users.noreply.github.com Indiegogo < 2018-03-01
 darkn3rd!users.noreply.github.com Rocket Lawyer < 2018-11-01
 darkn3rd!users.noreply.github.com goBalto < 2017-10-01
+darko!pipekit.io Pipekit
 darko.fabijan!gmail.com Semaphore / Rendered Text
 darkobas2!users.noreply.github.com Datafund
 darkofabijan!users.noreply.github.com Semaphore / Rendered Text
@@ -90124,6 +90134,8 @@ dmitrif!users.noreply.github.com Coursera
 dmitrif!users.noreply.github.com PagerDuty < 2020-11-01
 dmitrif!users.noreply.github.com eBay Inc. < 2019-03-01
 dmitrii!abramov.io Meta Platforms Inc.
+dmitrii!resolve.ai ResolveAI
+dmitrii!resolve.ai Splunk Inc. < 2026-11-30
 dmitrii!rheia.us Meta Platforms Inc.
 dmitrii-didenko!users.noreply.github.com DSR Corporation < 2022-09-01
 dmitrii-didenko!users.noreply.github.com RELEX < 2016-09-01
@@ -90265,7 +90277,8 @@ dmitry.zaets!gmail.com Easygenerator < 2015-07-01
 dmitry.zaets!gmail.com Lodgify < 2017-05-01
 dmitry.zaets!gmail.com OctoHR < 2019-01-01
 dmitry.zaets!gmail.com Trybe < 2017-10-01
-dmitryax!users.noreply.github.com Splunk Inc.
+dmitryax!users.noreply.github.com ResolveAI
+dmitryax!users.noreply.github.com Splunk Inc. < 2026-11-30
 dmitryilyin!users.noreply.github.com EPAM Systems Inc
 dmitryk!microsoft.com Microsoft Corporation
 dmitrykravchenko-flant!users.noreply.github.com Flant JCS
@@ -94853,6 +94866,10 @@ eblaauw!users.noreply.github.com Youwe < 2016-11-01
 eblaauw!users.noreply.github.com talabat
 eblahm!users.noreply.github.com VISTAPRINT CORPORATE SOLUTIONS INCORPORATED
 eblake!redhat.com Red Hat Inc.
+eblau!eblau.com Independent
+eblau!google.com Google LLC
+eblau!users.noreply.github.com Independent
+eblau-eng!users.noreply.github.com Google LLC
 ebma16!users.noreply.github.com NotFound
 ebondu!users.noreply.github.com NotFound
 ebottard!pivotal.io Pivotal
@@ -100931,9 +100948,9 @@ eva!styra.com Styra Inc
 eva10409!gmail.com Independent
 eva980636!users.noreply.github.com NotFound
 evabnd!users.noreply.github.com NotFound
-evacchi!users.noreply.github.com Red Hat Inc.
 evacchi!users.noreply.github.com Dylibso < 2025-10-31
 evacchi!users.noreply.github.com Mate < 2015-03-01
+evacchi!users.noreply.github.com Red Hat Inc.
 evacchi!users.noreply.github.com Red Hat Inc. < 2023-01-01
 evacchi!users.noreply.github.com Tetrate.io < 2024-07-01
 evacchi!users.noreply.github.com UniCredit < 2017-12-01
@@ -119468,6 +119485,7 @@ harshvkarn!users.noreply.github.com Independent < 2018-01-01
 harshvkarn!users.noreply.github.com MayaData Inc. (f/k/a CloudByte Inc)
 harshvkarn54!gmail.com Independent < 2018-01-01
 harshvkarn54!gmail.com MayaData Inc. (f/k/a CloudByte Inc)
+harsimar!users.noreply.github.com Microsoft Corporation
 harsimran-pabla!users.noreply.github.com Arista Networks < 2016-08-01
 harsimran-pabla!users.noreply.github.com Cisco Systems Inc. < 2015-07-01
 harsimran-pabla!users.noreply.github.com DigitalOcean < 2023-02-01
@@ -128464,14 +128482,16 @@ inocuo!gmail.com VMware Inc. < 2022-08-01
 inode1!users.noreply.github.com NotFound
 inorys!users.noreply.github.com NotFound
 inos123!users.noreply.github.com NotFound
-inoue.kotaro!linecorp.com Amazon Web Services Japan G.K.
+inoue.kotaro!linecorp.com Amazon Web Services Japan G.K. < 2026-12-01
 inoue.kotaro!linecorp.com Independent < 2022-04-01
 inoue.kotaro!linecorp.com LINE < 2023-10-01
 inoue.kotaro!linecorp.com LY Corporation < 2025-10-01
-inoue.kotaro!lycorp.co.jp Amazon Web Services Japan G.K.
+inoue.kotaro!linecorp.com SAKURA internet Inc.
+inoue.kotaro!lycorp.co.jp Amazon Web Services Japan G.K. < 2026-12-01
 inoue.kotaro!lycorp.co.jp Independent < 2022-04-01
 inoue.kotaro!lycorp.co.jp LINE < 2023-10-01
 inoue.kotaro!lycorp.co.jp LY Corporation < 2025-10-01
+inoue.kotaro!lycorp.co.jp SAKURA internet Inc.
 inputobject2!users.noreply.github.com NotFound
 inrumi!gmail.com Accenture Global Solutions Limited
 inrumi!gmail.com Hyperion < 2019-05-01
@@ -130734,6 +130754,10 @@ j.markus.olsson!gmail.com GitHub Inc.
 j.mcknight.d!gmail.com Intel Corporation
 j.nick.terry!gmail.com Google LLC
 j.nolan!otherwise.ch Meta Platforms Inc.
+j.p.zivalich!gmail.com Docker Inc. < 2019-03-01
+j.p.zivalich!gmail.com Independent < 2017-04-01
+j.p.zivalich!gmail.com Independent < 2020-03-01
+j.p.zivalich!gmail.com Pipekit
 j.patrick.earnest!gmail.com Booz Allen Hamilton Inc
 j.patrick.earnest!gmail.com Carfax Inc. < 2021-04-01
 j.patrick.earnest!gmail.com Skin+Touch Therapy < 2017-04-01
@@ -146522,8 +146546,10 @@ jp!jamezpolley.com HP Inc. < 2015-10-31
 jp!jpsim.com Lyft Inc.
 jp!jpsim.com Realm < 2017-08-01
 jp!moogsoft.com Moogsoft
-jp!pipekit.io Docker Inc.
+jp!pipekit.io Docker Inc. < 2019-03-01
 jp!pipekit.io Independent < 2017-04-01
+jp!pipekit.io Independent < 2020-03-01
+jp!pipekit.io Pipekit
 jp!poveda.net Olive < 2018-10-01
 jp!poveda.net Rowl < 2014-09-01
 jp!poveda.net Tesla Inc.
@@ -150408,10 +150434,11 @@ k.mousavizamani!travelaudience.com Binary Services < 2017-05-01
 k.mousavizamani!travelaudience.com Fit Analytics
 k.mousavizamani!travelaudience.com travel audience GmbH < 2016-11-01
 k.mousavizamani!travelaudience.com travel audience GmbH < 2017-12-01
-k.musaino!gmail.com Amazon Web Services Japan G.K.
+k.musaino!gmail.com Amazon Web Services Japan G.K. < 2026-12-01
 k.musaino!gmail.com Independent < 2022-04-01
 k.musaino!gmail.com LINE < 2023-10-01
 k.musaino!gmail.com LY Corporation < 2025-10-01
+k.musaino!gmail.com SAKURA internet Inc.
 k.nawaz.h!gmail.com Independent < 2015-06-01
 k.nawaz.h!gmail.com Independent < 2019-06-16
 k.nawaz.h!gmail.com Infosys Limited < 2017-06-01
@@ -159004,7 +159031,9 @@ krousey!google.com Temporal
 krousey!users.noreply.github.com Google LLC < 2021-08-01
 krousey!users.noreply.github.com Temporal
 krptg0!users.noreply.github.com NotFound
+krrish175-byte!users.noreply.github.com Independent
 krrish21march!gmail.com Independent
+krrishbiswas175!gmail.com Independent
 krrishdholakia!gmail.com Berri AI
 krrishdholakia!gmail.com FundRx < 2020-07-01
 krrishdholakia!gmail.com Independent < 2019-06-01
@@ -171845,10 +171874,11 @@ mail!mrclrchtr.de Independent < 2024-06-01
 mail!mrclrchtr.de Octalog
 mail!mrclrchtr.de Otto < 2023-11-01
 mail!mrclrchtr.de nterra < 2019-03-01
-mail!mssn.dev Amazon Web Services Japan G.K.
+mail!mssn.dev Amazon Web Services Japan G.K. < 2026-12-01
 mail!mssn.dev Independent < 2022-04-01
 mail!mssn.dev LINE < 2023-10-01
 mail!mssn.dev LY Corporation < 2025-10-01
+mail!mssn.dev SAKURA internet Inc.
 mail!muehlburger.at BearingPoint GmbH
 mail!muehlburger.at Independent < 2016-09-01
 mail!ne0h.de SAP
@@ -193194,18 +193224,21 @@ musamamehboob!gmail.com Chainstack < 2019-12-01
 musamamehboob!gmail.com Ingram Micro Cloud < 2018-09-01
 musamamehboob!gmail.com Odin Health < 2016-01-01
 musamamehboob!gmail.com Prudential
-musaprg!amazon.co.jp Amazon Web Services Japan G.K.
+musaprg!amazon.co.jp Amazon Web Services Japan G.K. < 2026-12-01
 musaprg!amazon.co.jp Independent < 2022-04-01
 musaprg!amazon.co.jp LINE < 2023-10-01
 musaprg!amazon.co.jp LY Corporation < 2025-10-01
-musaprg!amazon.com Amazon Web Services Japan G.K.
+musaprg!amazon.co.jp SAKURA internet Inc.
+musaprg!amazon.com Amazon Web Services Japan G.K. < 2026-12-01
 musaprg!amazon.com Independent < 2022-04-01
 musaprg!amazon.com LINE < 2023-10-01
 musaprg!amazon.com LY Corporation < 2025-10-01
-musaprg!users.noreply.github.com Amazon Web Services Japan G.K.
+musaprg!amazon.com SAKURA internet Inc.
+musaprg!users.noreply.github.com Amazon Web Services Japan G.K. < 2026-12-01
 musaprg!users.noreply.github.com Independent < 2022-04-01
 musaprg!users.noreply.github.com LINE < 2023-10-01
 musaprg!users.noreply.github.com LY Corporation < 2025-10-01
+musaprg!users.noreply.github.com SAKURA internet Inc.
 muscule!users.noreply.github.com NotFound
 museghost!users.noreply.github.com NotFound
 musicformellons!users.noreply.github.com NotFound
@@ -285540,6 +285573,8 @@ zmerali!cisco.com Cisco Systems Inc.
 zmerlynn!users.noreply.github.com Google LLC
 zmhassan!users.noreply.github.com Red Hat Inc.
 zmhassan!users.noreply.github.com Seneca College < 2014-04-01
+zmiklank!redhat.com Red Hat Inc.
+zmiklank!users.noreply.github.com Red Hat Inc.
 zmingxie!users.noreply.github.com Kira < 2021-03-01
 zmingxie!users.noreply.github.com Red Hat Inc. < 2015-06-01
 zmingxie!users.noreply.github.com Thomson Reuters Markets LLC < 2019-04-01
@@ -286354,18 +286389,3 @@ zzzzx10!users.noreply.github.com NotFound
 zzzzzzyzz!users.noreply.github.com NotFound
 ~!eligrey.com OFTN < 2019-06-01
 ~!eligrey.com Transcend
-zmiklank!redhat.com Red Hat Inc.
-zmiklank!users.noreply.github.com Red Hat Inc.
-darko!pipekit.io Pipekit
-12667373+eblau!users.noreply.github.com Independent
-eblau!eblau.com Independent
-eblau!users.noreply.github.com Independent
-272889408+eblau-eng!users.noreply.github.com Google LLC
-eblau!google.com Google LLC
-eblau-eng!users.noreply.github.com Google LLC
-harsimar!users.noreply.github.com Microsoft Corporation
-229748294+krrish175-byte!users.noreply.github.com Independent
-krrish175-byte!users.noreply.github.com Independent
-krrishbiswas175!gmail.com Independent
-capraroriccardo!gmail.com Independent < 2026-11-01
-capraroriccardo!gmail.com Pipekit
