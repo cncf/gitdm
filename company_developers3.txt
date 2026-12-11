@@ -2,6 +2,37 @@
 # If you see an error, please update developers_affiliations.txt and this file will be fixed
 # when regenerated.
 #be:
+ClearLife:
+	brettjenkins: brettjenkins!users.noreply.github.com from 2016-11-01 until 2021-04-01
+ClearML:
+	alegmal: alegmal!users.noreply.github.com from 2018-11-01 until 2020-01-01
+ClearMetal:
+	darkn3rd: darkn3rd!users.noreply.github.com from 2019-04-01 until 2019-12-01
+ClearPoint:
+	ahilmathew: ahil1232!gmail.com, ahilmathew!users.noreply.github.com from 2021-03-01 until 2022-07-01
+	cristian04: cristian04!gmail.com, cristian04!users.noreply.github.com from 2016-08-01 until 2018-10-01
+	jemerald: jemerald!users.noreply.github.com from 2020-09-01 until 2021-05-01
+	mpluhar: mpluhar!users.noreply.github.com from 2017-07-01 until 2019-02-01
+	ronamosa: ronamosa!users.noreply.github.com from 2019-02-01 until 2020-03-01
+ClearSale:
+	jelther: jetolgon!gmail.com from 2017-01-01 until 2019-02-01, from 2019-03-01
+ClearScale:
+	anselmenumbisia: anselmenumbisia!users.noreply.github.com from 2021-09-01 until 2022-01-01
+	dyvol777: dyvol777!users.noreply.github.com from 2021-08-01 until 2022-06-01
+	ppcololo: 35843703+ppcololo!users.noreply.github.com, ppcololo!users.noreply.github.com from 2019-12-01 until 2020-02-01
+ClearScore:
+	AlexLast: AlexLast!users.noreply.github.com, alexrichardlast!gmail.com from 2018-10-01
+	andredasilvapinto: andredasilvapinto!users.noreply.github.com from 2016-10-01 until 2017-03-01
+	dwardu89: dwardu89!users.noreply.github.com from 2017-09-01
+	guizmaii: guizmaii!users.noreply.github.com from 2020-01-01
+	joe-carpenter: joe-carpenter!users.noreply.github.com
+	topijag: topijag!users.noreply.github.com from 2018-01-01 until 2018-10-01
+ClearSense:
+	VirrageS: VirrageS!users.noreply.github.com, marcinkiewicz.janusz!icloud.com from 2015-07-01 until 2015-09-01
+ClearSlide:
+	Rushit: Rushit!users.noreply.github.com, rpatel.com!gmail.com until 2018-02-01
+ClearStack:
+	ajaya: ajaya!users.noreply.github.com from 2014-04-01
 ClearStory:
 	aaron-kasten: aaron-kasten!users.noreply.github.com until 2015-01-01
 	jayceebernardino: jayceebernardino!users.noreply.github.com from 2015-05-01 until 2019-04-01
@@ -44,6 +75,7 @@ Clearhaus:
 	brorbw: brorbw!users.noreply.github.com from 2021-05-01
 	dinesh: dinesh!users.noreply.github.com from 2014-12-01 until 2015-05-01
 Clearleap:
+	ExpertVagabond: ExpertVagabond!users.noreply.github.com from 2016-09-01 until 2018-05-01
 	ag237: ag237!users.noreply.github.com, agentgreen!gmail.com, tscanausa!gmail.com
 	j14s: dimes!j14s.com, j14s!users.noreply.github.com
 Clearlogin:
@@ -1194,6 +1226,8 @@ Cloudflare Inc:
 	zllovesuki: zllovesuki!users.noreply.github.com from 2020-06-01 until 2020-08-01
 Cloudflight:
 	WanzenBug: WanzenBug!users.noreply.github.com, moritz!wanzenbug.xyz from 2015-07-01 until 2020-04-01
+Cloudfreunde:
+	Zandereins: Zandereins!users.noreply.github.com from 2020-09-01 until 2025-10-01
 Cloudhouse:
 	HarithaRamesh: HarithaRamesh!users.noreply.github.com from 2020-12-01
 Cloudian Inc.:
@@ -2723,6 +2757,8 @@ CoinList:
 	codevbus: codevbus!users.noreply.github.com from 2022-03-01 until 2022-10-01
 CoinStats:
 	HaykManukyanAvetiky: HaykManukyanAvetiky!users.noreply.github.com from 2022-01-01 until 2022-05-01
+CoinSwitch:
+	iamvince: iamvince!users.noreply.github.com from 2021-09-01 until 2022-04-01
 Coinbase Inc.:
 	BrianBland: brian.t.bland!gmail.com from 2018-09-01
 	BrianBlandKY: BrianBlandKY!users.noreply.github.com from 2018-09-01
@@ -3086,6 +3122,7 @@ Comcast Cable Communications LLC (Xfinity):
 	mjmckay: mjmckay!users.noreply.github.com from 2016-02-01 until 2020-02-01
 	mxplusb: mike!reboot3times.org, mxplusb!users.noreply.github.com from 2015-04-01 until 2016-05-01
 	nborkert: neal.borkert!gmail.com from 2015-08-01 until 2021-08-01
+	nevinleidos: nevin.aragam!leidos.com from 2018-06-01 until 2019-04-01
 	nmische: nathan_mische!cable.comcast.com
 	pbagchi: pbagchi!users.noreply.github.com, priyasmita.bagchi!gmail.com
 	pbatey: pbatey!users.noreply.github.com from 2015-08-01
@@ -3873,6 +3910,7 @@ Confidential:
 	csimons: christopher.simons!viaoncology.com, christopherleesimons!gmail.com from 2018-01-01
 	dsolstad: dsolstad!users.noreply.github.com from 2021-06-01
 	eytan-avisror: adekock11!gmail.com, eytan-avisror!users.noreply.github.com, eytan.avisror!hotmail.com from 2015-01-01 until 2015-07-01
+	iamvince: iamvince!users.noreply.github.com from 2023-12-01
 	juliosueiras: juliosueiras!gmail.com, juliosueiras!users.noreply.github.com from 2017-07-01 until 2017-12-01
 	kapilt: kapilt!users.noreply.github.com from 2020-03-01
 	kindrajeet: kindrajeet!users.noreply.github.com from 2021-11-01
@@ -5274,6 +5312,7 @@ County of Simcoe:
 Coup:
 	alexandernilsson: alexandernilsson!users.noreply.github.com from 2016-02-01 until 2017-02-01
 Coupa:
+	gokulreddy07: gokulreddy07!users.noreply.github.com from 2019-11-01 until 2022-03-01
 	pkazi: parvezahmed.kazi!gmail.com from 2019-06-01
 	singhiqbal1007: singhiqbal1007!users.noreply.github.com from 2020-03-01
 Coupa Software:
@@ -5797,6 +5836,8 @@ Cribly:
 	Sanskar95: Sanskar95!users.noreply.github.com from 2021-01-01 until 2021-05-01
 CricHQ:
 	richardmcmillen: richardmcmillen!users.noreply.github.com from 2016-10-01 until 2017-12-01
+Cricket Wireless:
+	joshuaNjordan85: joshuaNjordan85!users.noreply.github.com from 2016-09-01 until 2018-02-01
 Cridea:
 	gtoonstra: gtoonstra!users.noreply.github.com until 2016-02-01
 Criminull Inc:
@@ -6223,6 +6264,8 @@ Cryptosys & Earthsea:
 	wizofe: code!wizofe.uk from 2015-01-01 until 2016-05-01
 Crystal Cruises:
 	dancadana: shermadana!gmail.com from 2017-01-01 until 2020-04-01
+Crystal Equation:
+	joshuaNjordan85: joshuaNjordan85!users.noreply.github.com from 2014-10-01 until 2016-09-01
 Crystal Mails:
 	daliborfilus: daliborfilus!users.noreply.github.com from 2021-09-01 until 2023-08-01
 Crystal Nexus Entertainment:
@@ -7648,6 +7691,7 @@ DICE Group:
 	tommyulfsparre: tommy!ulfsparre.se, tommyulfsparre!users.noreply.github.com from 2015-01-01 until 2016-10-01
 DICK'S:
 	SBhat35: sachit.s.bhat!vanderbilt.edu from 2016-06-01 until 2016-08-01
+	alan-bentley-pgh: alan-bentley-pgh!users.noreply.github.com from 2018-12-01 until 2024-04-01
 	damitkwr: damitkwr!users.noreply.github.com from 2019-01-01 until 2021-06-01
 	gspetrou: gspetrou98!gmail.com until 2019-08-01
 	jghal: jghal!users.noreply.github.com from 2019-06-01 until 2021-03-01
@@ -8937,6 +8981,8 @@ Data Republic:
 	coderigo: coderigo!users.noreply.github.com from 2016-03-01 until 2017-04-01
 Data Respons:
 	alexsven: alexsven!users.noreply.github.com until 2017-12-01
+Data Safeguard:
+	ajitsahu: ajitsahu69!gmail.com from 2025-09-01
 Data Science Retreat:
 	bimtauer: bimtauer!users.noreply.github.com from 2018-12-01 until 2019-04-01
 	dnouri: daniel.nouri!gmail.com from 2014-08-01 until 2015-03-01
@@ -9641,6 +9687,7 @@ Datavail:
 Datavalet:
 	bkanuka: bkanuka!gmail.com, bkanuka!users.noreply.github.com until 2015-02-01
 Datavant:
+	adalundhe: adalundhe!users.noreply.github.com from 2023-04-01 until 2025-09-01
 	omatthew98: matthew.owen!clay.com from 2019-05-01 until 2019-08-01, from 2020-08-01 until 2022-11-01
 Datavolo:
 	exceptionfactory: exceptionfactory!apache.org from 2023-10-01 until 2024-11-01
@@ -9769,6 +9816,8 @@ Davinci:
 	samuel-hopko: samuel-hopko!users.noreply.github.com from 2015-06-01 until 2020-06-01
 Davintoo:
 	aslubsky: aslubsky!gmail.com, aslubsky!users.noreply.github.com
+Davis:
+	abdeltaehass: abdeltaehass!users.noreply.github.com from 2016-07-01 until 2019-07-01
 Davis & Shirtliff:
 	Collins-Omariba: Collins-Omariba!users.noreply.github.com from 2025-08-01
 Davis & Wright:
@@ -10152,6 +10201,7 @@ DeepInfoLab:
 	Jassi10000: Jassi10000!users.noreply.github.com, jaskeerat10000!gmail.com from 2021-06-01 until 2021-07-01
 DeepIntent:
 	AmerSelimovic: AmerSelimovic!users.noreply.github.com from 2022-06-01
+	gauravshinde1729: gauravshinde1729!users.noreply.github.com from 2024-03-01
 	radenkoletic: radenkoletic!users.noreply.github.com from 2022-05-01
 DeepKnowledge Research:
 	antoniotorresm: antoniotorresm!users.noreply.github.com from 2020-10-01
@@ -10379,6 +10429,8 @@ Delen:
 	virtrixke: virtrixke!users.noreply.github.com
 Deleon Ventures:
 	rklubenspies: rklubenspies!users.noreply.github.com from 2015-04-01 until 2017-05-01
+Delfi:
+	nevinleidos: nevin.aragam!leidos.com from 2023-05-01 until 2024-04-01
 Delft Aerospace Rocket:
 	mihai1voicescu: mihai!almer-technologies.com, mihai1voicescu!users.noreply.github.com from 2018-09-01 until 2020-01-01
 Delft University of Technology:
@@ -10399,6 +10451,8 @@ Delighted:
 	salbertson: ascottalbertson!gmail.com, salbertson!users.noreply.github.com from 2015-12-01 until 2017-04-01
 Delimobil:
 	pumano: pumano!gmail.com, pumano!users.noreply.github.com from 2019-02-01
+Delinea:
+	paul007ex: paul007ex!users.noreply.github.com from 2018-01-01 until 2020-01-01
 Delinero:
 	Erwyn: martin!piwany.com from 2016-06-01 until 2018-11-01
 Delio:
@@ -11664,6 +11718,7 @@ Deutsche Telekom:
 	p-fruck: dev!p-fruck.de, philipp.fruck!telekom.de from 2025-06-01
 	plajjan: plajjan!users.noreply.github.com from 2014-12-01 until 2019-06-01
 	r0b2g1t: r0b2g1t!users.noreply.github.com from 2019-07-01
+	s10gopal: s10gopal!users.noreply.github.com
 	schrej: schrej!users.noreply.github.com from 2021-02-01
 	sebastiangaiser: sebastiangaiser!users.noreply.github.com until 2016-06-01
 	spielkind: spielkind!users.noreply.github.com
@@ -12998,6 +13053,8 @@ Distric:
 	lauralorenz: lauralorenz!users.noreply.github.com until 2015-04-01
 District 34:
 	AnitaErnszt: AnitaErnszt!users.noreply.github.com from 2020-03-01 until 2021-02-01
+District Hut:
+	abdeltaehass: abdeltaehass!users.noreply.github.com from 2024-03-01 until 2025-05-01
 District Medical:
 	RonMallory: RonMallory!users.noreply.github.com from 2018-03-01 until 2019-09-01
 District0x:
@@ -13187,7 +13244,7 @@ Docker Inc.:
 	Cycli: cycli!users.noreply.github.com
 	FrenchBen: frenchben!users.noreply.github.com
 	GordonTheTurtle: GordonTheTurtle!users.noreply.github.com
-	JPZ13: JPZ13!users.noreply.github.com, jp!pipekit.io from 2017-04-01
+	JPZ13: JPZ13!users.noreply.github.com, j.p.zivalich!gmail.com, jp!pipekit.io from 2017-04-01 until 2019-03-01
 	JimGalasyn: JimGalasyn!users.noreply.github.com from 2017-03-01 until 2018-04-01
 	Jwilliamsr: jessewilliams.r!gmail.com from 2022-10-01 until 2023-09-01
 	LK4D4: LK4D4!users.noreply.github.com, lk4d4!docker.com from 2014-08-01 until 2017-02-01
@@ -15952,67 +16009,3 @@ ESET North America:
 	ragoragino: kiselrastislav!gmail.com, ragoragino!users.noreply.github.com from 2018-07-01 until 2021-08-01
 	trmendes: trmendes!users.noreply.github.com from 2024-03-01
 	wporter82: wporter82!gmail.com until 2014-04-01
-ESG:
-	dcseifert: dcseifert!users.noreply.github.com from 2017-03-01 until 2018-08-01
-ESG Elektroniksystem:
-	containerpope: containerpope!users.noreply.github.com from 2017-05-01 until 2017-12-01
-ESGOTADO!:
-	caioq: caiogqueiroz!gmail.com from 2016-10-01 until 2017-07-01
-ESGROUP:
-	jbadeau: jbadeau!users.noreply.github.com, jose.badeau!gmail.com until 2019-06-01
-ESIEA:
-	ilyes-ihadjadene: ilyes-ihadjadene!users.noreply.github.com from 2019-09-01 until 2020-02-01, from 2020-02-01
-	ledoyen: ledoyen.loic!gmail.com from 2016-09-01 until 2023-01-01
-ESIGELEC:
-	psantus: psantus!users.noreply.github.com from 2023-09-01 until 2024-01-01
-	romainrossi: contact!romainrossi.fr
-ESImaging:
-	estechnical: ed!estechnical.co.uk, estechnical!users.noreply.github.com
-ESKA Capital:
-	GoldenCorgo: GoldenCorgo!users.noreply.github.com from 2021-11-01 until 2022-03-01
-ESL:
-	judyheflin: judyheflin!users.noreply.github.com from 2016-03-01 until 2018-09-01
-	triwats: triwats!users.noreply.github.com from 2016-06-01 until 2017-02-01
-ESL FACEIT:
-	EFG-TheDevopsGuy: EFG-TheDevopsGuy!users.noreply.github.com from 2022-11-01
-	Fitz7: Fitz7!users.noreply.github.com from 2020-05-01
-ESN:
-	JOUNAIDSoufiane: JOUNAIDSoufiane!users.noreply.github.com from 2018-06-01 until 2019-09-01
-ESN Global Media:
-	Amitk3293: Amitk3293!users.noreply.github.com from 2017-08-01 until 2020-07-01
-ESO Solutions:
-	bertold: bertold!users.noreply.github.com from 2017-04-01 until 2018-08-01
-	collink: collin.klopfenstein!gmail.com, collink!users.noreply.github.com from 2017-03-01
-ESPC:
-	adamsolymos: adamsolymos!users.noreply.github.com from 2016-09-01 until 2019-10-01
-ESPM:
-	ericcontainer: ericcontainer!users.noreply.github.com from 2019-12-01
-ESPN:
-	CharlieC3: CharlieC3!users.noreply.github.com, charles.cantoni!gmail.com from 2014-09-01 until 2018-03-01
-	montmanu: montmanu!users.noreply.github.com until 2015-07-01
-ESR Labs:
-	miklelappo: miklelappo!users.noreply.github.com from 2016-02-01 until 2021-08-01
-ESRF:
-	blochl: lbloch!janustech.com, leonid!daynix.com from 2016-06-01
-ESSIQ AB:
-	sumitjadhav1: sumitjadhav1!users.noreply.github.com from 2020-02-01 until 2020-04-01
-ESSS:
-	gcardozo123: gcardozo!inf.ufsm.br from 2018-01-01
-EST Technologies:
-	TimonOmsk: TimonOmsk!users.noreply.github.com
-ESTI:
-	RickyCaoCao: RickyCaoCao!users.noreply.github.com from 2016-06-01 until 2016-08-01
-ESTIEM:
-	eakyildirim: eakyildirim!users.noreply.github.com from 2018-11-01 until 2019-03-01
-	konsloiz: konsloiz!gmail.com, konsloiz!users.noreply.github.com until 2016-12-01
-ESTIM 96:
-	Doxicy: Doxicy!users.noreply.github.com from 2018-07-01 until 2018-08-01
-ESTsecurity:
-	bskim45: bskim45!gmail.com, bskim45!users.noreply.github.com from 2016-08-01 until 2018-01-01
-ESW:
-	goenning: goenning!users.noreply.github.com, me!goenning.net from 2019-12-01
-ESW Capital:
-	spron-in: spron-in!users.noreply.github.com from 2017-01-01 until 2020-09-01
-ESYLUX:
-	Xcalizorz: Xcalizorz!users.noreply.github.com from 2017-03-01 until 2018-03-01
-	zadjadr: zadjadr!users.noreply.github.com from 2017-03-01 until 2018-03-01
