@@ -2,6 +2,10 @@
 # If you see an error, please update developers_affiliations.txt and this file will be fixed
 # when regenerated.
 #be:
+The NetBSD:
+	iamleot: iamleot!users.noreply.github.com from 2015-08-01 until 2020-09-01
+The NetDev Society:
+	p8952: p!p8952.info, p8952!users.noreply.github.com from 2015-03-01 until 2015-11-01
 The New Bohemian Innovation Collaborative:
 	mrsegen: leif.nabil.segen!gmail.com, mrsegen!users.noreply.github.com from 2018-01-01 until 2020-01-01
 The Next 50:
@@ -14948,6 +14952,7 @@ Witei:
 	jecepeda: jecepeda!users.noreply.github.com from 2018-11-01 until 2019-02-01
 Witekio Holding:
 	AJacquiot: jacquiot.aurelien!gmail.com from 2016-03-01
+	Pixep: Pixep!users.noreply.github.com until 2024-12-01
 	atenart: antoine.tenart!bootlin.com, antoine.tenart!free-electrons.com until 2014-01-01
 	radarhere: radarhere!gmail.com, radarhere!users.noreply.github.com from 2016-08-01 until 2018-08-01
 WithSecure:

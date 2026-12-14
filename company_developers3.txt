@@ -2,6 +2,17 @@
 # If you see an error, please update developers_affiliations.txt and this file will be fixed
 # when regenerated.
 #be:
+ClearDATA:
+	LeankitJSmith: LeankitJSmith!users.noreply.github.com, jsmith!planview.com from 2018-04-01 until 2019-06-01
+	rvandegrift: ross!kallisti.us, rvandegrift!users.noreply.github.com from 2015-06-01
+	theherk: theherk!gmail.com, theherk!users.noreply.github.com from 2015-07-01 until 2020-02-01
+	uover822: uover822!users.noreply.github.com from 2018-03-01 until 2020-05-01
+ClearDesign:
+	o-shevchenko: oleksandr.shevchenko!datarobot.com from 2016-05-01 until 2016-09-01
+ClearEdge:
+	adamjshook: adamjshook!users.noreply.github.com from 2014-10-01 until 2015-12-01
+ClearGlass:
+	rohitjha941: rohitjha941!users.noreply.github.com from 2019-05-01 until 2019-08-01, from 2020-06-01 until 2021-05-01
 ClearLife:
 	brettjenkins: brettjenkins!users.noreply.github.com from 2016-11-01 until 2021-04-01
 ClearML:
@@ -1216,6 +1227,7 @@ Cloudflare Inc:
 	tbregolin: 17909188+tbregolin!users.noreply.github.com, tbregolin!users.noreply.github.com, thoms3rd!gmail.com from 2017-11-01
 	tcolgate: a.stefurishin!gmail.com, ishadowfax!me.com, tcolgate!gmail.com, tcolgate!users.noreply.github.com, tristan!qubit.com until 2016-05-01
 	terinjokes: terin!cloudflare.com, terinjokes!gmail.com, terinjokes!users.noreply.github.com
+	th0m: th0m!users.noreply.github.com from 2016-03-01
 	tholop: pierre!cs.columbia.edu, tholop!users.noreply.github.com from 2023-05-01
 	timruffles: timruffles!gmail.com, timruffles!googlemail.com, timruffles!users.noreply.github.com from 2017-07-01 until 2018-03-01
 	tpaulus: tpaulus!users.noreply.github.com from 2022-03-01
@@ -15997,15 +16009,3 @@ ESChat:
 ESD:
 	Xiryl: Xiryl!users.noreply.github.com, fabio!chiarani.it from 2018-01-01 until 2018-12-01
 	javisperez: javisperez!users.noreply.github.com from 2015-01-01 until 2016-06-01
-ESDS:
-	pranavpandit1: pranavpandit1!users.noreply.github.com from 2018-08-01 until 2019-01-01
-	vangarp: vangarp!users.noreply.github.com from 2018-08-01 until 2019-01-01
-ESEN:
-	dogukancagatay: dogukancagatay!users.noreply.github.com from 2015-05-01 until 2020-01-01
-ESET North America:
-	karol-bisztyga: karol-bisztyga!users.noreply.github.com from 2018-07-01 until 2019-12-01
-	kukacz: kukacz!users.noreply.github.com from 2022-11-01
-	mlipovsky: lipovsky.92!gmail.com, mlipovsky!users.noreply.github.com
-	ragoragino: kiselrastislav!gmail.com, ragoragino!users.noreply.github.com from 2018-07-01 until 2021-08-01
-	trmendes: trmendes!users.noreply.github.com from 2024-03-01
-	wporter82: wporter82!gmail.com until 2014-04-01

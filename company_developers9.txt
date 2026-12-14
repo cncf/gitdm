@@ -2,6 +2,10 @@
 # If you see an error, please update developers_affiliations.txt and this file will be fixed
 # when regenerated.
 #be:
+NetCom:
+	mfzhsn: mfzhsn!users.noreply.github.com from 2024-04-01 until 2024-12-01
+NetDB:
+	AbelHu: AbelHu!users.noreply.github.com, abelch!microsoft.com until 2017-01-01
 NetDevices SAS:
 	hussein-awala: houssein.awala.96!gmail.com, hussein-awala!users.noreply.github.com from 2019-09-01 until 2019-12-01
 NetDimensions:
@@ -16499,7 +16503,3 @@ QOS.CH Sarl:
 	ceki: ceki!qos.ch, ceki!users.noreply.github.com, hello!danielemargutti.com from 2015-01-01
 QPlay.cz:
 	SafarMirek: miroslav.safar!znojmo.cz from 2023-09-01 until 2024-03-01
-QPon HK Limited:
-	ykyuen: yingkityuen!gmail.com until 2018-06-01
-QQSolutions:
-	ctalave2: christopher.talavera!smartbear.com, ctalave2!users.noreply.github.com until 2016-12-01

@@ -2,6 +2,18 @@
 # If you see an error, please update developers_affiliations.txt and this file will be fixed
 # when regenerated.
 #be:
+ESDS:
+	pranavpandit1: pranavpandit1!users.noreply.github.com from 2018-08-01 until 2019-01-01
+	vangarp: vangarp!users.noreply.github.com from 2018-08-01 until 2019-01-01
+ESEN:
+	dogukancagatay: dogukancagatay!users.noreply.github.com from 2015-05-01 until 2020-01-01
+ESET North America:
+	karol-bisztyga: karol-bisztyga!users.noreply.github.com from 2018-07-01 until 2019-12-01
+	kukacz: kukacz!users.noreply.github.com from 2022-11-01
+	mlipovsky: lipovsky.92!gmail.com, mlipovsky!users.noreply.github.com
+	ragoragino: kiselrastislav!gmail.com, ragoragino!users.noreply.github.com from 2018-07-01 until 2021-08-01
+	trmendes: trmendes!users.noreply.github.com from 2024-03-01
+	wporter82: wporter82!gmail.com until 2014-04-01
 ESG:
 	dcseifert: dcseifert!users.noreply.github.com from 2017-03-01 until 2018-08-01
 ESG Elektroniksystem:
@@ -13573,6 +13585,8 @@ GlobalConnect:
 GlobalData:
 	SaraSSC: SaraSSC!users.noreply.github.com from 2019-11-01 until 2020-06-01
 	souvik-deepsource: souvik-deepsource!users.noreply.github.com from 2017-01-01 until 2017-11-01
+GlobalEdge:
+	vraghut: v.raghu!globaledgesoft.com
 GlobalFluency:
 	kevburnsjr: kevburnsjr!users.noreply.github.com from 2016-04-01 until 2016-09-01
 GlobalFoundries:

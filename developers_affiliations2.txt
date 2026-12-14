@@ -5,6 +5,18 @@
 # Note that email addresses below are "best effort" and are out-of-date
 # or inaccurate in many cases. Please do not rely on this email information
 # without verification.
+MikeSchroll: MikeSchroll!users.noreply.github.com
+	Veracode Inc. until 2015-04-01
+	Tech Sentry from 2015-04-01 until 2016-09-01
+	DNSFilter from 2016-09-01 until 2021-06-01
+	Career Break from 2021-06-01 until 2022-09-01
+	Stealth from 2022-09-01
+MikeSchulze: mschulze!datameer.com
+	Datameer
+MikeSpreitzer: MikeSpreitzer!users.noreply.github.com, mspreitz!us.ibm.com
+	International Business Machines Corporation
+MikeStall: mikestall!hotmail.com
+	Microsoft Corporation
 MikeStovallZebra: MikeStovallZebra!users.noreply.github.com
 	Grainger until 2015-05-01
 	Independent from 2015-05-01 until 2017-10-01
@@ -3049,6 +3061,14 @@ PPCM: PPCM!users.noreply.github.com
 	Mairie de Beausoleil from 2018-08-01
 PRDinesh: dinesh.ramakrishnan!hpe.com
 	HP Inc.
+PSKP-95: PSKP-95!users.noreply.github.com, patil8698parikshit!gmail.com
+	Independent until 2019-06-01
+	Siemens from 2019-06-01 until 2019-07-01
+	Independent from 2019-07-01 until 2020-01-01
+	Siemens from 2020-01-01 until 2020-06-01
+	Independent from 2020-06-01 until 2020-09-01
+	Siemens from 2020-09-01 until 2025-07-01
+	Cisco Systems Inc. from 2025-07-01
 PSalant726: PSalant726!users.noreply.github.com
 	HP Software until 2015-04-01
 	Independent from 2015-04-01 until 2015-07-01
@@ -4092,6 +4112,9 @@ Pixcell: Pixcell!users.noreply.github.com
 PixelJonas: Janz.Jonas!gmail.com, PixelJonas!users.noreply.github.com
 	Lufthansa Technik until 2020-05-01
 	Red Hat Inc. from 2020-05-01
+Pixep: Pixep!users.noreply.github.com
+	Witekio Holding until 2024-12-01
+	Axon from 2024-12-01
 Placidina: Placidina!users.noreply.github.com, placidina!protonmail.com
 	Independent until 2018-04-01
 	Sofit Gestão de Frota from 2018-04-01 until 2019-09-01
@@ -4233,6 +4256,8 @@ Pradyumnakashyap: pradyumnakas!gmail.com
 	Logical Clocks from 2020-01-01 until 2020-07-01
 	Ericsson from 2020-07-01 until 2020-09-01
 	Elastisys AB from 2020-09-01
+PragnyaKhandelwal: prag1704!gmail.com
+	Independent
 PrajwalBorkar: prajwalborkar5075!gmail.com
 	Independent until 2020-09-01
 	Elite from 2020-09-01 until 2021-03-01
@@ -14859,6 +14884,8 @@ YuxinZhou: YuxinZhou!users.noreply.github.com
 	Cisco Systems Inc. from 2018-05-01 until 2018-08-01
 	Independent from 2018-08-01 until 2019-02-01
 	VMware Inc. from 2019-02-01
+YvesChan: YvesChan!users.noreply.github.com, shanks.cyp!gmail.com
+	Alibaba Group
 YvosOnTheHub: YvosOnTheHub!users.noreply.github.com
 	NetApp
 Yxnt: Yxnt!users.noreply.github.com
@@ -23517,29 +23544,3 @@ alexeykazakov: alexeykazakov!users.noreply.github.com, alkazako!redhat.com
 alexeyklyukin: alexeyklyukin!users.noreply.github.com, porkbird!icloud.com
 	Zalando SE until 2018-08-01
 	Custard Insurance Adjusters Inc. from 2018-08-01
-alexeykudinkin: alexey.kudinkin!gmail.com, alexey.kudinkin!uber.com, alexeykudinkin!users.noreply.github.com
-	JetBrains s.r.o. until 2016-07-01
-	Uber from 2016-07-01 until 2021-09-01
-	Onehouse from 2021-09-01 until 2023-02-01
-	Independent from 2023-02-01 until 2023-04-01
-	Anyscale from 2023-04-01 until 2026-04-01
-	Databricks Inc. from 2026-04-01
-alexeypukhov: AlexeyPukhov!users.noreply.github.com, alexey.pukhov!appdynamics.com, apukhov!cisco.com, puhov.alexey!gmail.com
-	Independent until 2013-12-11
-	AppDynamics LLC from 2013-12-11 until 2017-06-01
-	Cisco Systems Inc. from 2017-06-01
-alexeyzhuchkov: alexeyzhuchkov!users.noreply.github.com
-	ITSirius until 2016-12-01
-	Fairwaves Inc from 2016-12-01 until 2017-07-01
-	Open from 2017-07-01 until 2018-06-01
-	Independent from 2018-06-01 until 2018-10-01
-	TOP CASE from 2018-10-01
-alexeyzimarev: alexeyzimarev!users.noreply.github.com
-	Multicase until 2015-08-01
-	ABAX from 2015-08-01 until 2020-03-01
-	Event Store from 2020-03-01
-alexfornuto: alexfornuto!users.noreply.github.com, github!alexf.co
-	Linode LLC. until 2016-12-01
-	Pantheon Platform from 2016-12-01 until 2021-02-01
-	Armory from 2021-02-01 until 2021-06-01
-	Pomerium from 2021-06-01
