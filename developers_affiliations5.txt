@@ -18083,9 +18083,10 @@ ibizaman: ibizaman!users.noreply.github.com
 	Fastly from 2019-02-01 until 2024-09-01
 	WEDO from 2024-09-01
 iblancasa: iblancas!redhat.com, iblancasa!gmail.com, iblancasa!users.noreply.github.com, israel!rti.com
-	Independent until 2016-08-01
-	RTI from 2016-08-01 until 2021-04-01
-	Red Hat Inc. from 2021-05-01 until 2025-01-10
+	Independent until 2017-08-01
+	RTI from 2017-08-01 until 2021-04-01
+	Red Hat Inc. from 2021-04-01 until 2025-01-10
+	Independent from 2025-01-10 until 2025-02-03
 	Coralogix from 2025-02-03
 iblazhko: iblazhko!users.noreply.github.com
 	LANDESK until 2014-10-01
@@ -23836,7 +23837,3 @@ jausmus: james.ausmus!intel.com
 	Intel Corporation
 jaustin: jonathan.austin!arm.com
 	ARM
-javabrett: javabrett!gmail.com, javabrett!users.noreply.github.com, jmoldow!alum.mit.edu
-	Oracle America Inc.
-javacruft: james.page!canonical.com, james.page!ubuntu.com
-	Canonical Ltd.

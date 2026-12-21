@@ -2,6 +2,9 @@
 # If you see an error, please update developers_affiliations.txt and this file will be fixed
 # when regenerated.
 #be:
+QIMA:
+	Gabitchov: Gabitchov!users.noreply.github.com from 2018-12-01
+	trecloux: trecloux!users.noreply.github.com from 2022-03-01 until 2022-06-01
 QITEC:
 	neverpanic: neverpanic!users.noreply.github.com from 2022-01-01 until 2022-12-01
 QIVOS:
@@ -1840,7 +1843,7 @@ RTE (Reseau de Transport dElectricite):
 RTEMS:
 	AmaanC: AmaanC!users.noreply.github.com, amaan.cheval!gmail.com from 2019-02-01
 RTI:
-	iblancasa: iblancasa!gmail.com, iblancasa!users.noreply.github.com from 2017-07-01 until 2021-04-01
+	iblancasa: iblancas!redhat.com, iblancasa!gmail.com, iblancasa!users.noreply.github.com, israel!rti.com from 2017-08-01 until 2021-04-01
 RTI International:
 	clayheaton: clayheaton!users.noreply.github.com until 2016-09-01
 	mdscruggs: mdscruggs!users.noreply.github.com until 2015-08-01
@@ -5067,7 +5070,7 @@ Red Hat Inc.:
 	ianw: ianw!users.noreply.github.com, iwienand!redhat.com
 	ianzhang366: ianzhang366!users.noreply.github.com, izhang!redhat.com
 	ibihim: ibihim!users.noreply.github.com, kostrows!redhat.com from 2021-07-01
-	iblancasa: iblancasa!gmail.com, iblancasa!users.noreply.github.com from 2021-04-01
+	iblancasa: iblancas!redhat.com, iblancasa!gmail.com, iblancasa!users.noreply.github.com, israel!rti.com from 2021-04-01 until 2025-01-10
 	ibolton336: ibolton!redhat.com from 2018-10-01
 	ibragins: ibragins!redhat.com from 2019-05-01
 	ibuziuk: ilyabuziuk!gmail.com from 2016-02-01
@@ -14424,6 +14427,7 @@ Sarthak Goswami:
 Sarum:
 	memes: memes!matthewemes.com, memes!users.noreply.github.com from 2016-12-01 until 2017-04-01
 Sarva:
+	pawannn: pawannn!users.noreply.github.com from 2023-07-01 until 2026-04-01
 	suhas-chikkanna: suhas-chikkanna!users.noreply.github.com from 2023-07-01 until 2023-10-01
 Sarvika:
 	manan1979: manan1979!users.noreply.github.com from 2024-05-01
@@ -15828,9 +15832,3 @@ Securr:
 	kirtanchandak: kirtanchandak!users.noreply.github.com from 2023-04-01
 Sed:
 	bheisler: brookheisler!gmail.com, redattack34!gmail.com until 2017-04-01
-Sedai:
-	Assem-Hafez: Assem-Hafez!users.noreply.github.com from 2020-06-01 until 2023-06-01
-Sedam:
-	pja237: pja237!users.noreply.github.com from 2015-11-01 until 2017-08-01
-Sedbox:
-	gabeguz: gabe!lifewaza.com, gabeguz!users.noreply.github.com until 2014-10-01
