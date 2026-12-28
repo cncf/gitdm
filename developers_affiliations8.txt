@@ -5,6 +5,98 @@
 # Note that email addresses below are "best effort" and are out-of-date
 # or inaccurate in many cases. Please do not rely on this email information
 # without verification.
+nv1-0: nv1-0!users.noreply.github.com
+	Sonim until 2016-09-01
+	Jifflenow from 2016-09-01 until 2018-07-01
+	Lenskart from 2018-07-01 until 2019-11-01
+	Founding from 2019-11-01 until 2021-05-01
+	Rapido from 2021-05-01
+nvanbenschoten: nvanbenschoten!gmail.com, nvanbenschoten!users.noreply.github.com
+	Cockroach Labs
+nvanheuverzwijn: nicolas.vanheu!gmail.com, nvanheuverzwijn!users.noreply.github.com
+	Kronos Incorporated until 2018-04-01
+	Equisoft from 2018-04-01
+nvanrymenant: nvanrymenant!users.noreply.github.com
+	IPG until 2014-10-01
+	ASCO from 2014-10-01 until 2016-11-01
+	Getronics from 2016-11-01 until 2018-11-01
+	Klarrio BV from 2018-11-01
+nvartolomei: nvartolomei!gmail.com, nvartolomei!users.noreply.github.com
+	Independent
+nvbkdw: nvbkdw!users.noreply.github.com
+	Broadcom Corporation until 2015-10-01
+	Thomson Reuters Markets LLC from 2015-10-01 until 2017-01-01
+	AWS from 2017-01-01 until 2020-12-01
+	Uber from 2020-12-01 until 2022-12-01
+	Stealth from 2022-12-01
+nvcastet: nvcastet!users.noreply.github.com
+	Energy Solutions until 2015-10-01
+	International Business Machines Corporation from 2015-10-01
+nvcnvn: nguyen!open-vn.org, nvcnvn!users.noreply.github.com
+	Finsom until 2014-10-01
+	Independent from 2014-10-01 until 2015-01-01
+	Intern Avenue from 2015-01-01 until 2016-10-01
+	Independent from 2016-10-01 until 2016-12-01
+	Lazada from 2016-12-01 until 2018-09-01
+	NTUC from 2018-09-01 until 2019-03-01
+	Independent from 2019-03-01 until 2019-05-01
+	Manabie from 2019-05-01
+nvdv: aflatnine!gmail.com, modestdev!gmail.com
+	Independent
+nvibert: nicolas.vibert!isovalent.com, nvibert!users.noreply.github.com
+	Isovalent
+nvjmayo: jmayo!nvidia.com
+	NVIDIA Corporation until 2018-12-01
+	Google LLC from 2018-12-01 until 2019-09-01
+	NVIDIA Corporation from 2019-09-01
+nvlsianpu: andrzej.puzdrowski!nordicsemi.no, nvlsianpu!users.noreply.github.com
+	Apator until 2015-03-01
+	Nordic Semiconductor ASA from 2015-03-01
+nvndnl: 36742550+nvndnl!users.noreply.github.com
+	Google LLC
+nvolker: nvolker!users.noreply.github.com
+	Independent until 2015-03-01
+	SensePost from 2015-03-01 until 2015-12-01
+	Independent from 2015-12-01 until 2016-06-01
+	MWR from 2016-06-01 until 2016-07-01
+	Independent from 2016-07-01 until 2017-06-01
+	Mobius from 2017-06-01 until 2017-07-01
+	MWR from 2017-07-01 until 2017-11-01
+	Zappi from 2017-11-01
+nvpw: pwalmsley!nvidia.com
+	NVIDIA Corporation
+nvrohanv: nvrohanv!users.noreply.github.com
+	Independent until 2024-02-05
+	NVIDIA Corporation from 2024-02-05
+nvsajeeva: nvsajeeva!gmail.com
+	ShipXpress until 2015-08-01
+	Millennium IT from 2015-08-01 until 2016-08-01
+	Plutus from 2016-08-01 until 2017-09-01
+	Mad Mobile LK from 2017-09-01 until 2021-05-01
+	Wired2Perform from 2021-05-01 until 2022-08-01
+	Credit Karma Inc. from 2022-08-01 until 2024-11-01
+	CertDirectory.io from 2024-11-01
+nvsd: nvsd!users.noreply.github.com
+	Xferall
+nvtkaszpir: kaszpir!gmail.com, nvtkaszpir!users.noreply.github.com
+	Xstream until 2017-06-01
+	CodiLime Sp. z o.o. from 2017-06-01 until 2020-11-01
+	Applica from 2020-11-01
+nvvalchev: nvvalchev!users.noreply.github.com
+	SAP
+nw0: nicholassimws!gmail.com
+	PT. Telekomunikasi Indonesia International (Telin) until 2017-03-01
+	StarHub Ltd from 2017-03-01
+nwakalka: nikhil.wakalkar!capgemini.com
+	Capgemini until 2017-11-01
+	BNY from 2017-11-01 until 2019-09-01
+	T-Systems from 2019-09-01 until 2024-09-01
+	International Business Machines Corporation from 2024-09-01
+nwalke: tubaguy50035!gmail.com
+	Barkley until 2015-05-01
+	Red Nova from 2015-05-01 until 2017-01-01
+	SMG from 2017-01-01 until 2018-03-01
+	Oddball from 2018-03-01
 nwalters512: nwalters512!users.noreply.github.com
 	The Blue Alliance until 2017-04-01
 	Zillow from 2017-04-01 until 2017-08-01
@@ -23593,80 +23685,3 @@ satori: b!codemonkey.ru, satori!dropbox.com
 	YANDEX LLC until 2015-11-01
 	Dropbox Inc. from 2015-11-01 until 2019-02-01
 	Microsoft Corporation from 2019-02-01
-satoru-takeuchi: satoru-takeuchi!users.noreply.github.com, satoru.takeuchi!gmail.com
-	Fujitsu Limited until 2017-03-01
-	Cybozu from 2017-03-01
-satrox28: satrox28!users.noreply.github.com
-	International Business Machines Corporation until 2015-11-01
-	Life Fitness from 2015-11-01 until 2019-09-01
-	Loblaw from 2019-09-01
-sats-23: Sathvik.S!ibm.com, s.sathvik23!gmail.com
-	Independent until 2024-07-01
-	International Business Machines Corporation from 2024-07-01
-sattarfeizollahibarough: sattar.fgh!gmail.com, sattarfeizollahibarough!users.noreply.github.com
-	Behpardakht Mellat until 2016-02-01
-	Sadad from 2016-02-01
-saturnism: rayt!google.com, saturnism!users.noreply.github.com
-	Google LLC
-satvik2131: satvik2131!users.noreply.github.com
-	Independent until 2020-09-01
-	Internship from 2020-09-01 until 2020-12-01
-	Independent from 2020-12-01 until 2022-06-01
-	Intersrnship from 2022-06-01
-satyacube: satyacube!gmail.com, satyacube!users.noreply.github.com
-	Cisco Systems Inc.
-satyajitghana: satyajitghana7!gmail.com
-	Independent until 2015-01-01
-	Xiaomi from 2015-01-01 until 2016-03-01
-	Independent from 2016-03-01 until 2018-08-01
-	1LearnApp from 2018-08-01 until 2018-10-01
-	Independent from 2018-10-01 until 2019-06-01
-	Ei Systems from 2019-06-01 until 2019-07-01
-	Independent from 2019-07-01 until 2020-06-01
-	Inkers from 2020-06-01
-satyakrish: satyakrish!users.noreply.github.com
-	Wipro until 2016-07-01
-	Fujitsu Limited from 2016-07-01 until 2018-07-01
-	Independent from 2018-07-01 until 2018-10-01
-	Crestron Electronics from 2018-10-01
-satyamg1620: Satyam.Gupta.16!ibm.com, satyamg1620!users.noreply.github.com
-	Independent until 2019-06-01
-	FinBox from 2019-06-01 until 2019-08-01
-	Independent from 2019-08-01 until 2020-07-01
-	Cognizant Technology Solutions from 2020-07-01 until 2021-10-01
-	Independent from 2021-10-01 until 2024-01-01
-	International Business Machines Corporation from 2024-01-01
-satyamkale27: satyamkale27!users.noreply.github.com
-	Independent
-satyamksharma: ksatyam433!gmail.com
-	Independent until 2023-03-01
-	CodeClause from 2023-03-01 until 2023-04-01
-	GirlScript Foundation from 2023-04-01 until 2023-08-01
-	Independent from 2023-08-01 until 2024-06-01
-	Eve Shark from 2024-06-01 until 2025-01-01
-	NST Cyber from 2025-01-01
-satyamz: satyam.zode!cloudbyte.com, satyam.zode!openebs.io, satyamz!users.noreply.github.com, satyamzode!gmail.com
-	Hackers Den until 2014-08-01
-	Independent from 2014-08-01 until 2015-03-01
-	The Free Company from 2015-03-01 until 2015-09-01
-	Harkelham Ltd. from 2015-09-01 until 2016-03-01
-	Debian from 2016-03-01 until 2016-09-01
-	ACI Worldwide Inc. from 2016-09-01 until 2017-04-01
-	MayaData Inc. (f/k/a CloudByte Inc) from 2017-04-01 until 2019-09-01
-	Doxel.ai from 2019-09-01
-satyaranjanp: satyaranjanp!users.noreply.github.com
-	Independent until 2016-11-01
-	Wipro Limited from 2016-11-01 until 2019-02-01
-	Independent from 2019-02-01
-satyasm: satyadeepm!google.com, satyasm!users.noreply.github.com
-	Yahoo! Inc. until 2016-07-01
-	Walmart Inc. from 2016-07-01 until 2017-11-01
-	Independent from 2017-11-01 until 2018-02-01
-	Google LLC from 2018-02-01
-satybald: satybald!users.noreply.github.com, sayatez!gmail.com, stb!satybald.com
-	GreenApple
-sau-lanvy: sau-lanvy!users.noreply.github.com
-	Bluesea until 2015-04-01
-	NashTech from 2015-04-01
-saubaner: saubaner!users.noreply.github.com
-	Publicis Sapient

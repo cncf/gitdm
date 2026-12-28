@@ -2,6 +2,40 @@
 # If you see an error, please update developers_affiliations.txt and this file will be fixed
 # when regenerated.
 #be:
+EPITA:
+	Byh0ki: Byh0ki!users.noreply.github.com
+	ClumsyApe: ClumsyApe!users.noreply.github.com, geoffrey.legourrierec!gmail.com from 2019-03-01
+	EtienneCoutaud: EtienneCoutaud!users.noreply.github.com from 2016-01-01 until 2016-12-01
+	Fumesover: Fumesover!users.noreply.github.com from 2019-09-01 until 2020-08-01
+	Horgix: horgix!users.noreply.github.com until 2015-01-01
+	KoltesDigital: KoltesDigital!users.noreply.github.com, bloutiouf!gmail.com from 2018-03-01 until 2019-11-01
+	MrFreezeex: MrFreezeex!users.noreply.github.com from 2020-01-01 until 2021-03-01
+	RenaudWasTaken: RenaudWasTaken!users.noreply.github.com, renaud.gaubert!gmail.com, rgaubert!nvidia.com until 2015-08-01
+	SkReD: SkReD!users.noreply.github.com, mshipov!yandex.ru from 2016-01-01 until 2016-12-01
+	Skallwar: Skallwar!users.noreply.github.com, esteban.blanc!epita.fr from 2019-07-01 until 2020-09-01
+	audebert: audebert!users.noreply.github.com, contact!halfr.net, halfr!lse.epita.fr
+	dgrisonnet: dgrisonn!redhat.com, dgrisonnet!users.noreply.github.com from 2017-10-01 until 2018-06-01, from 2018-12-01 until 2019-12-01
+	etiennecoutaud: e.coutaud!gmail.com, etienne.coutaud!pyxida.io from 2016-01-01 until 2016-12-01
+	ledoyen: ledoyen.loic!gmail.com from 2023-01-01 until 2024-01-01
+	qwazerty: kevin.houdebert!gmail.com, qwazerty!users.noreply.github.com until 2015-01-01
+	rissson: rissson!users.noreply.github.com from 2019-08-01 until 2020-07-01, from 2022-05-01 until 2022-07-01
+EPITECH:
+	BenoitLF: benoit.linsey-fazi!aqemia.com from 2017-05-01 until 2018-06-01
+	Dr0p42: maxime!jublou.fr from 2021-09-01 until 2022-06-01
+	arcln: arcln!users.noreply.github.com, hello!achaloin.com from 2018-09-01 until 2019-04-01
+	frouioui: frouioui!users.noreply.github.com from 2019-03-01 until 2020-02-01
+	jeremylvln: jeremy!jeremylvln.fr from 2019-02-01 until 2020-03-01
+	lodi-g: lodi-g!users.noreply.github.com from 2018-02-01 until 2019-03-01
+	nwmqpa: thomas.nicollet!nebulis.io from 2019-11-01 until 2020-03-01
+	skyf0l: skyf0l!users.noreply.github.com from 2020-12-01 until 2022-03-01
+EPIX:
+	anderm3: anderm3!users.noreply.github.com from 2018-09-01 until 2020-03-01
+	jseiser: jseiser!users.noreply.github.com from 2020-09-01 until 2021-06-01
+EPL:
+	getJv: jhonatanvinicius!gmail.com from 2019-08-01 until 2021-01-01
+EPOM:
+	Artemon-line: Artemon-line!users.noreply.github.com until 2017-09-01
+	moskitone: moskitone!users.noreply.github.com from 2015-03-01 until 2019-03-01
 EPOST:
 	christian-schlichtherle: christian!schlichtherle.de, christian-schlichtherle!users.noreply.github.com from 2016-10-01 until 2017-03-01
 EPS LT:
@@ -1111,6 +1145,8 @@ Edumall.vn:
 	unklhe: pmint93!users.noreply.github.com, unklhe!users.noreply.github.com
 Edumonks:
 	yuvi17: kumaryuvraj118!gmail.com, yuvi17!users.noreply.github.com from 2015-07-01 until 2015-12-01
+Edunet Foundation:
+	The-Peacemaker: The-Peacemaker!users.noreply.github.com from 2025-06-01 until 2025-07-01
 Eduqz:
 	fsmiamoto: fmiamoto!acm.org from 2019-03-01 until 2019-09-01
 Edureka:
@@ -3800,6 +3836,7 @@ Ericsson:
 	mhristache: mhristache!users.noreply.github.com
 	mihneastaub: mihneastaub!users.noreply.github.com from 2020-02-01 until 2021-07-01
 	mihstaub: mihstaub!users.noreply.github.com from 2020-02-01 until 2021-07-01
+	mikma: mikma!users.noreply.github.com from 2019-12-01 until 2024-01-01
 	milanbalazs: milanbalazs01!gmail.com from 2018-10-01
 	minshenglin: minshenglin!users.noreply.github.com
 	mivanovvs: mivanovvs!users.noreply.github.com from 2018-01-01
@@ -5198,6 +5235,7 @@ Experis:
 	cluster2600: cluster2600!users.noreply.github.com from 2021-07-01 until 2022-01-01
 	dpuniaredhat: dpuniaredhat!users.noreply.github.com until 2014-09-01
 	drewsortega: drewsortega!users.noreply.github.com from 2017-06-01 until 2017-09-01
+	ferponse: ferponse!users.noreply.github.com from 2022-01-01 until 2022-11-01
 	kinclay: kinclay!users.noreply.github.com from 2020-03-01 until 2020-11-01
 	larhauga: larhauga!users.noreply.github.com until 2014-09-01
 	lechuk47: lechuk47!users.noreply.github.com, seed22!gmail.com until 2017-11-01
@@ -6332,6 +6370,7 @@ FactSet Research Systems Inc.:
 	tardigummie: justin!jvreeland.com until 2014-06-01
 	taylor-schneider: taylor-schneider!users.noreply.github.com until 2015-07-01
 	travisby: travisby!gmail.com, travisby!users.noreply.github.com
+	whysosuresh: whysosuresh!gmail.com, whysosuresh!users.noreply.github.com from 2016-07-01 until 2018-02-01
 	wreed4: wreed4!users.noreply.github.com from 2014-06-01 until 2017-10-01
 	zeroshade: zotthewizard!gmail.com until 2022-07-01
 Factcool:
@@ -10646,8 +10685,6 @@ Förenade Care:
 Försvarsmakten:
 	GustavJaner: gustav.janer!gmail.com from 2015-01-01 until 2015-08-01
 	Hugne: erik.hugne!gmail.com from 2015-10-01
-Försäkringskompassen:
-	mikma: mikma!users.noreply.github.com from 2016-01-01 until 2018-01-01
 G DATA:
 	jkrusy: jkrusy!users.noreply.github.com from 2025-08-01
 G&L Digital Media Engineering:
@@ -13043,6 +13080,7 @@ GirlScript Foundation:
 	GaganpreetKaurKalsi: gagansinghkalsi4126!gmail.com from 2022-02-01 until 2022-05-01
 	GeniusLearner: GeniusLearner!users.noreply.github.com from 2020-02-01 until 2020-05-01
 	GuraaseesSingh: GuraaseesSingh!users.noreply.github.com from 2024-06-01
+	Harihara04sudhan: Harihara04sudhan!users.noreply.github.com from 2024-10-01 until 2024-11-01
 	HetviSoni: HetviSoni!users.noreply.github.com from 2022-03-01 until 2022-05-01
 	Himanshu664: Himanshu664!users.noreply.github.com from 2021-09-01 until 2021-11-01, from 2022-03-01 until 2022-05-01
 	ItsRoy69: ItsRoy69!users.noreply.github.com, jyotirmoyroy649!gmail.com from 2022-04-15 until 2022-05-01
@@ -14348,6 +14386,7 @@ Goldman Sachs & Co. LLC:
 	rnburn: rnburn!users.noreply.github.com, ryan.burn!gmail.com until 2014-07-01
 	rsanders: rsanders!users.noreply.github.com from 2020-10-01
 	sergeyfd: sergeyfd!gmail.com, sergeyfd!users.noreply.github.com
+	sevki: s!sevki.org, sevki!users.noreply.github.com from 2020-08-01 until 2022-06-01
 	shreyassrivatsan: shreyassrivatsan!users.noreply.github.com from 2014-11-01 until 2016-07-01
 	shubham-uipath: shubham-uipath!users.noreply.github.com from 2022-02-01 until 2023-03-01
 	sky333999: sky333999!users.noreply.github.com from 2015-06-01 until 2015-08-01, from 2016-07-01 until 2022-06-01

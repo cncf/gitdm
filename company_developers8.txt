@@ -2,6 +2,12 @@
 # If you see an error, please update developers_affiliations.txt and this file will be fixed
 # when regenerated.
 #be:
+Liquid:
+	graned: gran_ed!hotmail.com from 2015-12-01 until 2016-05-01
+	jasoares: jaisoares!gmail.com, jasoares!users.noreply.github.com until 2016-05-01
+	reguengos: reguengos!users.noreply.github.com until 2016-05-01
+	tiloso: tiloso!users.noreply.github.com from 2016-01-01 until 2018-08-01
+	tommyasai: tommyasai!users.noreply.github.com from 2021-09-01 until 2022-03-01
 Liquid Analytics:
 	nappa85: marco.napetti!gmail.com, nappa85!users.noreply.github.com from 2023-03-01 until 2023-05-01
 Liquid Barcodes:
@@ -3196,8 +3202,6 @@ Magnus Deininger:
 	machineperson: machineperson!users.noreply.github.com, nadja!ef.gy
 Magnus Medical:
 	ypicard: yann.picard95!gmail.com, ypicard!users.noreply.github.com from 2021-05-01
-Magnusson:
-	mikma: mikma!users.noreply.github.com from 2020-01-01
 Magor:
 	philipsparrow: philipsparrow!users.noreply.github.com until 2017-05-01
 Magoya:
@@ -4159,6 +4163,7 @@ Mars Symbioscience:
 Marsa Maroc:
 	TAnas0: TAnas0!users.noreply.github.com until 2014-08-01
 Marsh:
+	MayorFaj: MayorFaj!users.noreply.github.com from 2026-04-01
 	martomor: martomor!users.noreply.github.com from 2016-05-01
 Marsh McLennan:
 	divayprakash: divayprakash!users.noreply.github.com from 2020-05-01
@@ -4946,6 +4951,8 @@ Mayflower:
 	globin: robin.gloster!mayflower.de
 	periklis: periklis!nefeli.eu until 2017-08-01
 	saitonakamura: saitonakamura!users.noreply.github.com from 2022-10-01
+Mayhem:
+	ivg: ivg!ieee.org from 2022-09-01 until 2025-11-01
 Maykin Media:
 	AndreSteenveld: AndreSteenveld!users.noreply.github.com, andre.steenveld!gmail.com from 2015-01-01 until 2015-12-01
 Mayo:
@@ -6165,6 +6172,7 @@ MercadoLibre Inc.:
 	vitorvasc: vitor.vasconcellos!mercadolivre.com, vitorvasc!users.noreply.github.com, vvasconcellos1!gmail.com from 2021-06-21 until 2026-04-17
 Mercadona:
 	KrasimirAntonov: KrasimirAntonov!users.noreply.github.com from 2022-09-01
+	ferponse: ferponse!users.noreply.github.com from 2023-11-01
 	vicmarbev: vicmarbev!users.noreply.github.com from 2021-09-01
 Mercadão:
 	afonso-pereira: afonso-pereira!users.noreply.github.com from 2023-11-01 until 2024-04-01
@@ -7217,6 +7225,7 @@ MetacenterIO:
 	mward29: mward29!users.noreply.github.com from 2018-07-01
 Metaco:
 	e-desouza: e-desouza!users.noreply.github.com from 2023-04-01 until 2023-07-01
+	vkobel: vkobel!users.noreply.github.com from 2017-12-01 until 2021-09-01
 Metacode:
 	wiktor-k: wiktor!metacode.biz, wiktor-k!users.noreply.github.com
 Metacraft:
@@ -7694,6 +7703,7 @@ Microsoft Corporation:
 	Banchio: Banchio!users.noreply.github.com
 	BenjaminHuang: BenjaminHuang!users.noreply.github.com, streamingmind!gmail.com from 2022-08-01
 	BernieWhite: BernieWhite!users.noreply.github.com from 2016-12-01
+	Bickor: Bickor!users.noreply.github.com, martin.heberling.dalies!gmail.com from 2022-05-01 until 2022-08-01, from 2023-07-01
 	Binyang2014: Binyang2014!users.noreply.github.com, bin.yang.li.2010!gmail.com
 	BlackRider97: BlackRider97!users.noreply.github.com from 2018-10-01
 	BrennanConroy: BrennanConroy!users.noreply.github.com, brecon!microsoft.com
@@ -9573,6 +9583,7 @@ Microsoft Corporation:
 	seushermsft: seushermsft!users.noreply.github.com
 	sf1tzp: sf1tzp!users.noreply.github.com from 2021-08-01 until 2024-11-01
 	sfc-gh-gshe: guozhen.she!snowflake.com from 2019-01-01 until 2019-06-01
+	sfc-gh-lshi: sfc-gh-lshi!users.noreply.github.com from 2020-02-01 until 2023-11-01
 	sgoings: segoings!microsoft.com, seth!deis.com, sethgoings!gmail.com, sgoings!deis.com, sgoings!engineyard.com, sgoings!users.noreply.github.com from 2017-04-01
 	shahriak: shahriak!users.noreply.github.com from 2020-04-01
 	shahzzzam: samarthmshah!gmail.com, shahzzzam!users.noreply.github.com
@@ -10943,6 +10954,8 @@ Mixcloud:
 Mixed:
 	TobiasSchaffner: TobiasSchaffner!users.noreply.github.com, tobiasschaffner87!outlook.com from 2017-10-01
 	aknapp: aknapp!users.noreply.github.com, knappster!knappster.net until 2014-05-01
+Mixed Bit:
+	wrr: jan!mixedbit.org until 2016-05-01
 Mixmax:
 	jpdstan: jpdstan!users.noreply.github.com from 2018-08-01 until 2020-07-01
 	skeggse: eli!mixmax.com, skeggse!users.noreply.github.com from 2016-05-01 until 2016-08-01, from 2017-05-01 until 2020-09-01
@@ -11208,8 +11221,10 @@ Modal:
 	cweld510: cweld510!users.noreply.github.com from 2024-08-01
 	ekzhang: ekzhang1!gmail.com from 2022-02-01 until 2025-10-01, from 2026-11-01
 	luiscape: luiscape!users.noreply.github.com from 2022-03-01
+	nicolaslara: nicolaslara!gmail.com from 2026-01-01
 	pawalt: pawalt!users.noreply.github.com, pwpon500!gmail.com from 2024-06-01
 	thecodingwizard: nathan.r.wang!gmail.com from 2024-01-01 until 2024-02-01, from 2024-08-01 until 2025-09-01
+	xpbowler: xpbowler!users.noreply.github.com from 2025-04-01 until 2025-08-01
 Modal Labs:
 	Eric-Zhang1990: Eric-Zhang1990!users.noreply.github.com, shifengzhang1990!gmail.com from 2022-02-01
 	e-zhang: e-zhang!users.noreply.github.com from 2022-10-01
@@ -12166,6 +12181,8 @@ Mount Olivet Careview:
 	samvelie: samvelie!users.noreply.github.com from 2014-11-01 until 2017-01-01
 Mount Olympus Resorts:
 	juliophp: adeyemi.julius!gmail.com from 2017-04-01 until 2017-09-01
+Mount Thor:
+	haoyifan: haoyifan!umich.edu from 2026-07-01
 Mountain Heaven:
 	james1miller93: james1miller93!users.noreply.github.com from 2015-11-01 until 2016-04-01
 Mountain Pass Solutions Inc.:
@@ -12462,6 +12479,8 @@ Mu Sigma:
 	invincibleJai: mailjai.vardhan!gmail.com until 2015-03-01
 MuLearn:
 	akashrchandran: chandranrakash!gmail.com from 2023-06-01 until 2023-11-01
+MuLearn VJCET:
+	The-Peacemaker: The-Peacemaker!users.noreply.github.com from 2026-04-01
 MubasherTrade:
 	marcobebway: marco.bebway!sap.com, marcobebway!users.noreply.github.com from 2015-04-01 until 2016-07-01
 Muber:
@@ -14391,6 +14410,7 @@ NVIDIA Corporation:
 	trozet: trozet!redhat.com, trozet!users.noreply.github.com from 2025-08-04
 	twittidai: twittidai!users.noreply.github.com from 2020-01-01
 	varunrsekar: varunrsekar!users.noreply.github.com, vsekar!nvidia.com from 2022-06-06
+	vax-r: vax-r!users.noreply.github.com from 2025-12-01
 	visheshtanksale: visheshtanksale!users.noreply.github.com, vtanksale!nvidia.com
 	vtlrazin: vitaliyra!nvidia.com, vtlrazin!users.noreply.github.com from 2020-04-01
 	willb: willb!users.noreply.github.com, willbenton!me.com from 2020-09-01
@@ -14399,6 +14419,7 @@ NVIDIA Corporation:
 	x-y-z: zi.yan!cs.rutgers.edu, zi.yan!normal.zone from 2016-05-01 until 2016-08-01, from 2017-01-01 until 2017-05-01, from 2019-01-01
 	xdu31: jasondu31.coding!gmail.com, jaydu!nvidia.com, xdu31!users.noreply.github.com from 2025-12-01
 	xiay-nv: xiay!nvidia.com
+	xpbowler: xpbowler!users.noreply.github.com from 2025-01-01 until 2025-04-01, from 2025-08-01 until 2025-12-01
 	ykulazhenkov: ykulazhenkov!users.noreply.github.com from 2021-02-01
 	yland: yland!users.noreply.github.com from 2021-02-01
 	ylil93: ylil93!users.noreply.github.com from 2021-02-01
@@ -15790,81 +15811,3 @@ NetApp:
 	yehielnetapp: yehielnetapp!users.noreply.github.com from 2021-06-01
 	yijiem: yijiem!users.noreply.github.com from 2015-08-01 until 2017-03-01
 	yuv00191: yuv00191!users.noreply.github.com from 2022-05-01
-NetApp Inc:
-	Abhishekvrshny: Abhishekvrshny!users.noreply.github.com, abhishek.varshney!flipkart.com until 2015-06-01
-	Ashutosh-Shukla: shukla.as!husky.neu.edu from 2019-12-01
-	Boaz17: boazh!netapp.com
-	FranBarrera: FranBarrera!users.noreply.github.com, fran!stackpointcloud.com
-	JarLowrey: JarLowrey!users.noreply.github.com from 2015-06-01 until 2015-08-01
-	PaddyOH: pohannigan!cloudbees.com until 2014-04-01
-	Puneeth-n: Puneeth-n!users.noreply.github.com until 2014-12-01
-	Ranganaths8: Ranganaths8!users.noreply.github.com from 2017-05-01 until 2019-02-01
-	aajdinov: aajdinov!users.noreply.github.com, amel.a.z!gmail.com from 2017-01-01
-	ameade: ameade!users.noreply.github.com, mr.alex.meade!gmail.com from 2014-02-13 until 2016-06-10
-	androsadamson: andros!netapp.com
-	arieljatib: ariel.jatib!gmail.com, arieljatib!users.noreply.github.com from 2015-12-01 until 2018-09-01, from 2018-09-01
-	arvindn05: arvindn05!gmail.com until 2014-05-01
-	avasani: avasani!users.noreply.github.com, vasani.ashwin!gmail.com from 2016-02-01 until 2017-08-01
-	baldwinSPC: baldwin!stackpointcloud.com, baldwinSPC!users.noreply.github.com
-	batkins61: batkins61!users.noreply.github.com
-	bswartz: ben!swartzlander.org, bswartz!netapp.com, bswartz!users.noreply.github.com, bswartzlander!google.com until 2022-08-05
-	clintonk: cknight!netapp.com, clintonk!users.noreply.github.com
-	edevenport: edevenport!users.noreply.github.com
-	edwinzrodriguez: ed.rodriguez!netapp.com
-	engineerakki: engineerakki!users.noreply.github.com from 2016-08-01 until 2020-01-01
-	galthaus: galthaus!austin.rr.com, galthaus!users.noreply.github.com from 2013-01-01 until 2014-09-01
-	garthk: garth!garthk.com, garthk!users.noreply.github.com until 2015-06-01
-	gouthampacha: gouthampacha!users.noreply.github.com from 2015-06-01 until 2018-03-01
-	helgifeiti: helgahja!gmail.com, helgifeiti!users.noreply.github.com from 2016-05-01 until 2017-08-01, from 2017-08-01
-	igor-feoktistov: igor-feoktistov!users.noreply.github.com
-	jadekler: deklerk!google.com, jadekler!gmail.com, jadekler!users.noreply.github.com until 2014-06-01
-	jimmyseto: jimmyseto!gmail.com, jimmyseto!users.noreply.github.com from 2018-08-01
-	johnmeneghini: john.a.meneghini!gmail.com, johnm!netapp.com
-	joonas: joonas!bergi.us, joonas!digitalocean.com, joonas!users.noreply.github.com, joonas.bergius!gmail.com from 2019-01-01 until 2019-07-01
-	jrcichra: jrcichra!users.noreply.github.com from 2019-05-01
-	kalis2: kalis!netapp.com
-	kangarlou: ardalan.kangarlou!netapp.com, kangarlou!users.noreply.github.com
-	kaslin: kaslin!users.noreply.github.com until 2017-01-01
-	kevinhutton: kevinrajahutton!gmail.com until 2018-12-01
-	kshultzCB: kshultz!cloudbees.com until 2014-07-01
-	ktenzer: ktenzer!users.noreply.github.com until 2015-01-01
-	ljdelight: ljdelight!gmail.com, ljdelight!users.noreply.github.com
-	lxfontes: lxfontes!gmail.com, lxfontes!users.noreply.github.com from 2018-12-01 until 2019-05-01
-	ntfrnzn: nate!stackpointcloud.com, nfranzen+github!gmail.com, ntfrnzn!users.noreply.github.com
-	odacremolbap: odacremolbap!gmail.com, odacremolbap!users.noreply.github.com, pablo!stackpointcloud.com, pablo!triggermesh.com until 2020-03-01
-	onkarbhat: onkarbhat!users.noreply.github.com, onkarbhat13!gmail.com until 2017-05-01
-	pavannd1: pavannd1!users.noreply.github.com from 2015-06-01 until 2018-03-01
-	peturgq: peturgq!users.noreply.github.com from 2016-06-01 until 2017-08-01, from 2017-08-01 until 2019-03-01
-	prashanth-nayak: pnayak!netapp.com
-	protochron: protochron!gmail.com
-	r2sd: r2sd!users.noreply.github.com from 2017-06-01 until 2019-04-01
-	rafmonteiro: rafmonteiro!users.noreply.github.com until 2015-07-01
-	resker: alexei.led!gmail.com, esker!me.com, resker!users.noreply.github.com until 2015-01-01
-	rhefner1: rhefner1!users.noreply.github.com until 2015-08-01
-	rimusz: rimusz!users.noreply.github.com, rmocius!gmail.com from 2017-04-01 until 2017-10-01
-	ryancox: rcox!lyft.com, ryan.a.cox!gmail.com, ryancox!users.noreply.github.com until 2014-12-01
-	ryphon: dylan!shepard.dev, ryphon!users.noreply.github.com until 2016-04-01
-	satbirchhikara: 34478047+satbirchhikara!users.noreply.github.com, satbir.singh!mayadata.io, satbirchhikara!users.noreply.github.com until 2017-02-01
-	sdake: sdake!ibm.com, sdake!redhat.com, sdake!users.noreply.github.com, stdake!cisco.com, steven.dake!gmail.com, steven.dake!netapp.com from 2018-11-25 until 2019-05-15
-	shivakmerla: shivakrishna.merla!netapp.com
-	shivanshu21: shivanshu21!users.noreply.github.com until 2015-09-01
-	sirianni: sirianni!users.noreply.github.com until 2014-03-01
-	sputnick: eiki!greenqloud.com, sputnick!users.noreply.github.com
-	stallamr: stallamr!netapp.com
-	sudhindra-hub: sudhip1234!yahoo.com from 2014-10-01 until 2016-12-01
-	suganthidewakar: sudha.dew!gmail.com, suganthidewakar!users.noreply.github.com from 2014-05-01 until 2016-01-01
-	sumitshatwara: sumitshatwara!users.noreply.github.com from 2018-06-01 until 2019-04-01
-	tduzan: tduzan!users.noreply.github.com from 2014-10-01 until 2015-12-01
-	tombarron: tombarron!users.noreply.github.com, tpb!dyncloud.net until 2015-12-11
-	wonkarthik: wonkarthik!users.noreply.github.com from 2015-05-01 until 2019-04-01
-	xinglin: agaragatyi!gmail.com, xinglin!cs.utah.edu
-	yogi-sagar: ykshirsa!netapp.com, yogi-sagar!users.noreply.github.com
-NetApp Instaclustr:
-	autotune: autotune!users.noreply.github.com from 2020-08-01 until 2021-08-01
-NetApp SolidFire:
-	jacobweinstock: jacobweinstock!users.noreply.github.com from 2017-05-01 until 2020-10-01
-	michael-odell: michael-odell!users.noreply.github.com, michael.odell!automox.com until 2018-11-01
-NetBSD:
-	ahoka: adam.hoka!gmail.com, ahoka!users.noreply.github.com until 2016-04-01
-NetBase:
-	linjmeyer: lin!linmeyer.net, linjmeyer!users.noreply.github.com until 2017-06-01
